@@ -49,7 +49,7 @@ python3 bist_sweep.py --port /dev/ttyUSB1 --bitdir quickstart --runs 2 --room-te
 #   -> ../results/bist_silicon.csv (eine Zeile pro Lauf)
 ```
 
-Gemessen auf einem Board (`results/bist_silicon_gowin.csv`, Raumtemperatur 20 °C, je 2 Läufe à 3^19 = 1 162 261 467 Vektoren).
+Gemessen auf einem Board (`results/bist_silicon_gowin.csv`, Raumtemperatur ca. 20 °C, nicht geregelt, je 2 Läufe à 3^19 = 1 162 261 467 Vektoren).
 Gowin-STA-Fmax = Spalte `gowin_fmax_testclk_mhz` in `out_gowin/builds_gowin.csv`.
 
 | Bitstream (`quickstart/`) | DUT | f_test | Gowin-STA-Fmax | Fehler Lauf 1 / 2 | Ergebnis |
