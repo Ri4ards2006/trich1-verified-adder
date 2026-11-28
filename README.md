@@ -72,7 +72,7 @@ open-toolchain builds that fail on silicon, kept as evidence. Measured error cou
 |---|---|
 | `lean/` | Lean 4 proofs (`fa_correct`, `ripple_correct`, `dual_chain_correct`, …); `lean/check/` re-checks the `omega` steps with z3 |
 | `rtl/` | reference cells, ripple adder, dual-carry-chain adder `tadd_2cc.v`, binary baselines, TRICH-1 cell and chain (`rtl/trich/`) |
-| `formal/` | SymbiYosys checks, incl. k-induction over the TRICH-1 top level (`formal/trich_top/`) |
+| `formal/` | SymbiYosys checks, incl. k-induction over the TRICH-1 top level (`formal/trich_top/`). `tadd.sby prove` is the monolithic baseline; it times out from N=6 (`results/scale_z3.csv`), which motivates the per-cell proof. |
 | `sim/` | exhaustive 3^19 simulation (Verilator) and smoke tests |
 | `go/`, `patches/` | Go tests and fix for findings F1–F4 against the original TRICH-1 repository |
 | `scripts/` | SDF-based STA, timing sweeps, solver-scaling scripts |
