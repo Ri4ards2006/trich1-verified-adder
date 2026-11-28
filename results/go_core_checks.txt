@@ -1,0 +1,24 @@
+=== RUN   TestFullAdderExhaustive
+    exhaustive_check_test.go:16: WRONG a=- b=- c=+ -> s=- co=- (s+3co=-4, expected -1)
+    exhaustive_check_test.go:16: WRONG a=- b=0 c=0 -> s=- co=- (s+3co=-4, expected -1)
+    exhaustive_check_test.go:16: WRONG a=- b=+ c=- -> s=- co=- (s+3co=-4, expected -1)
+    exhaustive_check_test.go:16: WRONG a=- b=+ c=+ -> s=+ co=- (s+3co=-2, expected 1)
+    exhaustive_check_test.go:16: WRONG a=0 b=- c=- -> s=+ co=0 (s+3co=1, expected -2)
+    exhaustive_check_test.go:16: WRONG a=0 b=+ c=+ -> s=- co=0 (s+3co=-1, expected 2)
+    exhaustive_check_test.go:16: WRONG a=+ b=- c=- -> s=- co=+ (s+3co=2, expected -1)
+    exhaustive_check_test.go:16: WRONG a=+ b=- c=+ -> s=+ co=+ (s+3co=4, expected 1)
+    exhaustive_check_test.go:16: WRONG a=+ b=0 c=0 -> s=+ co=+ (s+3co=4, expected 1)
+    exhaustive_check_test.go:16: WRONG a=+ b=+ c=- -> s=+ co=+ (s+3co=4, expected 1)
+    exhaustive_check_test.go:21: FullAdder: 10 of 27 cases violate s + 3*c = a + b + cin
+--- PASS: TestFullAdderExhaustive (0.00s)
+=== RUN   TestXORvsVerilog
+    exhaustive_check_test.go:41: XOR mismatch a=- b=+: Go=+ Verilog=-
+    exhaustive_check_test.go:41: XOR mismatch a=+ b=-: Go=+ Verilog=-
+    exhaustive_check_test.go:45: XOR: 2 of 9 cases differ between Go and Verilog
+--- PASS: TestXORvsVerilog (0.00s)
+=== RUN   TestFullAdderFixedExhaustive
+--- PASS: TestFullAdderFixedExhaustive (0.00s)
+=== RUN   TestAlgebra
+--- PASS: TestAlgebra (0.00s)
+PASS
+ok  	github.com/tedkotz/trich-ternary/core	0.002s

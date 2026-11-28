@@ -1,0 +1,1 @@
+vectors=1162261467 mismatches=1041200646 invalid_outputs=0 time=42.3 s (27.5 Mvec/s)

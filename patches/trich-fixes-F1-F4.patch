@@ -1,0 +1,154 @@
+diff --git a/core/algerba.go b/core/algerba.go
+index 39b77c9..9274207 100644
+--- a/core/algerba.go
++++ b/core/algerba.go
+@@ -18,10 +18,15 @@ func TernarySum(a, b Trit) Trit {
+     return Trit(val)
+ }
+ 
++// CalculateCarry liefert den Übertrag c' mit s + 3*c' = a + b + c (s = balancierter Rest).
++// Vorher: Majority-Logik, die in 10 von 27 Fällen falsch war.
+ func CalculateCarry(a, b, c Trit) Trit {
+-    // Einfache Majority-Logik für den Carry
+-    if a == b || a == c || b == c {
+-        return a // Vereinfachte Carry-Logik für Balanced Ternary
+-    }
+-    return Zero
++    x := a.ToInt() + b.ToInt() + c.ToInt() // -3..+3
++    s := balancedResidue(x)
++    return Trit((x - s) / 3)
++}
++
++// balancedResidue bildet x auf den Rest in {-1, 0, +1} modulo 3 ab.
++func balancedResidue(x int) int {
++    return ((x+1)%3+3)%3 - 1
+ }
+\ No newline at end of file
+diff --git a/core/gates.go b/core/gates.go
+index f23982d..74ea603 100644
+--- a/core/gates.go
++++ b/core/gates.go
+@@ -19,9 +19,18 @@ func TernaryOR(a, b Trit) Trit {
+     return TernaryNAND(TernaryNOT(a), TernaryNOT(b))
+ }
+ 
+-// TernaryXOR: Wichtig für Addition! 
+-// XOR ist hier etwas spezieller im Ternär-System.
++// TernaryXOR: symmetrische Differenz, identisch zu fn_xor in ternary_alu.v:
++// gleich -> 0, Abstand 1 -> +1, Abstand 2 ({+1,-1}) -> -1  (= balancierter Rest von |a-b|).
++// Vorher: ungleich -> +1, widersprach der Hardware für (+1,-1) und (-1,+1).
+ func TernaryXOR(a, b Trit) Trit {
+-    if a == b { return Zero }
+-    return PosOne
++    d := a.ToInt() - b.ToInt()
++    if d < 0 { d = -d }
++    switch d {
++    case 0:
++        return Zero
++    case 1:
++        return PosOne
++    default:
++        return NegOne
++    }
+ }
+\ No newline at end of file
+diff --git a/core/logic_test.go b/core/logic_test.go
+index 7a1d1e5..4603eb0 100644
+--- a/core/logic_test.go
++++ b/core/logic_test.go
+@@ -8,4 +8,35 @@ func TestAlgebra(t *testing.T) {
+     if s != Zero || c != PosOne {
+         t.Errorf("FullAdder failed: expected 0 with carry +, got %v with carry %v", s, c)
+     }
+-}  
+\ No newline at end of file
++}
++
++var allTrits = []Trit{NegOne, Zero, PosOne}
++
++// Alle 27 Fälle gegen die Spezifikation s + 3*c' = a + b + c (Paper: Definition 3).
++func TestFullAdderAll27Cases(t *testing.T) {
++    for _, a := range allTrits {
++        for _, b := range allTrits {
++            for _, c := range allTrits {
++                s, co := FullAdder(a, b, c)
++                if s.ToInt()+3*co.ToInt() != a.ToInt()+b.ToInt()+c.ToInt() {
++                    t.Errorf("FullAdder(%v,%v,%v) = (%v,%v) verletzt s+3c' = a+b+c", a, b, c, s, co)
++                }
++            }
++        }
++    }
++}
++
++// XOR muss mit fn_xor in hw/tang_nano_9k/src/ternary_alu.v übereinstimmen (Befund F3).
++func TestXORMatchesHardware(t *testing.T) {
++    hw := map[[2]Trit]Trit{
++        {NegOne, NegOne}: Zero, {NegOne, Zero}: PosOne, {NegOne, PosOne}: NegOne,
++        {Zero, NegOne}: PosOne, {Zero, Zero}: Zero, {Zero, PosOne}: PosOne,
++        {PosOne, NegOne}: NegOne, {PosOne, Zero}: PosOne, {PosOne, PosOne}: Zero,
++    }
++    for k, want := range hw {
++        if got := TernaryXOR(k[0], k[1]); got != want {
++            t.Errorf("TernaryXOR(%v,%v) = %v, Hardware liefert %v", k[0], k[1], got, want)
++        }
++    }
++}
++
+diff --git a/hw/tang_nano_9k/src/top.v b/hw/tang_nano_9k/src/top.v
+index 25f0134..ddcc422 100644
+--- a/hw/tang_nano_9k/src/top.v
++++ b/hw/tang_nano_9k/src/top.v
+@@ -76,6 +76,9 @@ module top (
+     reg [23:0] frame_counter;
+     reg [19:0] uart_activity_timer;
+ 
++    // Reserved 2B1T code 2'b11 never enters a register (paper: Remark 1, findings F1/F2)
++    wire [1:0] rx_trit = (rx_byte[1:0] == 2'b11) ? 2'b00 : rx_byte[1:0];
++
+     // Helper: Cycle a 2B1T trit (-1 -> 0 -> +1 -> -1)
+     function [1:0] cycle_trit(input [1:0] in_t);
+         case (in_t)
+@@ -150,15 +153,16 @@ module top (
+                 // Format 1: 8'b1000_ii_vv (ii: 0=A, 1=B, 2=Cin; vv: 2B1T val)
+                 else if (rx_byte[7:4] == 4'b1000) begin
+                     case (rx_byte[3:2])
+-                        2'b00: alu_a_reg   <= rx_byte[1:0];
+-                        2'b01: alu_b_reg   <= rx_byte[1:0];
+-                        2'b10: alu_cin_reg <= rx_byte[1:0];
++                        2'b00: alu_a_reg   <= rx_trit;
++                        2'b01: alu_b_reg   <= rx_trit;
++                        2'b10: alu_cin_reg <= rx_trit;
+                         default: ;
+                     endcase
+                 end
+                 // Format 2: 8'b0100_iiii with 2B1T in lowest bits (direct index set)
+                 else if (rx_byte[7:6] == 2'b01) begin
+-                    reg_trits[rx_byte[5:2]*2 +: 2] <= rx_byte[1:0];
++                    if (rx_byte[5:2] < 4'd9)                  // only trits 0..8 exist
++                        reg_trits[rx_byte[5:2]*2 +: 2] <= rx_trit;
+                 end
+             end
+         end
+@@ -276,5 +280,21 @@ module top (
+     assign led[4] = (mode_reg == 2'b01) ? 1'b0 : 1'b1;  // LED4: Mode 2 indicator
+     assign led[5] = (mode_reg == 2'b10) ? 1'b0 : 1'b1;  // LED5: Mode 3 indicator
+ 
++`ifdef FORMAL
++    // Invariant (paper: Remark 1): once reset has been applied, no ALU operand register and no
++    // trit of reg_trits ever holds the reserved code 2'b11, whatever bytes arrive on the UART.
++    // Proved by k-induction with SymbiYosys (uart_rx, video and DVI blackboxed, PLL as a wire).
++    reg f_reset_seen = 1'b0;
++    always @(posedge clk_pix) if (!sys_rst_n) f_reset_seen <= 1'b1;
++    integer fi;
++    always @* begin
++        if (f_reset_seen && sys_rst_n) begin
++            assert (alu_a_reg   != 2'b11);
++            assert (alu_b_reg   != 2'b11);
++            assert (alu_cin_reg != 2'b11);
++            for (fi = 0; fi < 9; fi = fi + 1)
++                assert (reg_trits[2*fi +: 2] != 2'b11);
++        end
++    end
++`endif
+ endmodule
+-

@@ -1,0 +1,32 @@
+3^9 = 19683  range = +- 9841
+3^19 = 1162261467
+bits for same range (two's complement): 15 -> range -16384 16383
+2B1T bits: 18  state usage: 19683 of 262144 = 7.508 %
+encoding efficiency log2(3)/2 = 0.7925
+FF ratio 18/15 = 1.2
+radix economy E(3)/E(2) = 0.9464
+valid fraction of 2B1T input space for adder: 3^19/2^38 = 0.423 %
+x=-3 mult=1 s=+0 co=-1
+x=-2 mult=3 s=+1 co=-1
+x=-1 mult=6 s=-1 co=+0
+x=+0 mult=7 s=+0 co=+0
+x=+1 mult=6 s=+1 co=+0
+x=+2 mult=3 s=-1 co=+1
+x=+3 mult=1 s=+0 co=+1
+carry nonzero cases: 8 /27
+0000+---0 42
+0000+-0++ 58
+0000++-0+ 100
+UART: 11520 B/s; per vector TX 13 B, RX 10 B
+  sequential: 1.997 ms/vec -> 1e6 vec = 33.3 min; 3^19 = 26.9 days
+  pipelined (TX-bound): 1.128 ms/vec -> 1e6 vec = 18.8 min
+on-chip BIST 3^19 @ 25.2 MHz (1 vec/clk): 46.1 s
+on-chip BIST 3^19 @ 27.0 MHz (1 vec/clk): 43.0 s
+on-chip BIST 3^19 @ 50.0 MHz (1 vec/clk): 23.2 s
+9841 + 1 = 9842 = -9841 + 3^9 -> 9842
+LVCMOS33 spec: VOL<=0.4V @ IOL=drive, VOH>=VCCO-0.4V; at 3.3V -> VOH>=2.9V
+  I=4 mA: pull-up test R_load at VOH=2.9V: 725 Ohm; pull-down test R to 3.3V at VOL=0.4V: 725 Ohm; P_R=11.6 mW
+  I=8 mA: pull-up test R_load at VOH=2.9V: 362 Ohm; pull-down test R to 3.3V at VOL=0.4V: 362 Ohm; P_R=23.2 mW
+  I=12 mA: pull-up test R_load at VOH=2.9V: 242 Ohm; pull-down test R to 3.3V at VOL=0.4V: 242 Ohm; P_R=34.8 mW
+  I=16 mA: pull-up test R_load at VOH=2.9V: 181 Ohm; pull-down test R to 3.3V at VOL=0.4V: 181 Ohm; P_R=46.4 mW
+  I=24 mA: pull-up test R_load at VOH=2.9V: 121 Ohm; pull-down test R to 3.3V at VOL=0.4V: 121 Ohm; P_R=69.6 mW

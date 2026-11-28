@@ -1,0 +1,6 @@
+design,desc,dut_alu_yosys,ref_alu_yosys,tot_alu_pnr,sweeps,min_err,max_err
+A1,32-Bit-Addition a + b,33,0,302,2181,0,0
+A2,32-Bit-Subtraktion a - b,33,0,302,2180,0,0
+A3,"16-Bit-Vergleiche a==b, a<b, a>=b",16,0,286,2181,0,0
+A4,32-Bit-Zaehler +1 mit Enable & srst,32,0,302,2180,0,0
+A5,Konstanten a + 19683 und a - 19683,66,0,336,2181,0,0

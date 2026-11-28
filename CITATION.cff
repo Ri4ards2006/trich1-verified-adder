@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it as below."
+title: "TRICH-1: verified balanced-ternary addition, from theorem to silicon (artifact)"
+version: "0.4"
+date-released: 2026-12-08
+authors:
+  - family-names: Zuikov
+    given-names: Richard
+    affiliation: "Independent Researcher"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO: eigene ORCID-ID eintragen
+repository-code: "https://github.com/Ri4ards2006/trich1-verified-adder"
+keywords:
+  - balanced ternary
+  - formal verification
+  - Lean 4
+  - FPGA
+  - carry chain

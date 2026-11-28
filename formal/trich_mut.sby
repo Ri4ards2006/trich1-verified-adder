@@ -1,0 +1,11 @@
+[options]
+mode bmc
+depth 1
+[engines]
+smtbmc z3
+[script]
+read -formal ternary_alu_mutant.v trich_alu_props.sv
+prep -top trich_alu_props
+[files]
+ternary_alu_mutant.v
+trich_alu_props.sv

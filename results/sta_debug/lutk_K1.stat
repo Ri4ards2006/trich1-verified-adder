@@ -1,0 +1,19 @@
+
+3. Printing statistics.
+
+=== lutk ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+       26 wire bits
+       14 public wires
+       26 public wire bits
+        3 ports
+        9 port bits
+       21 cells
+        8   DFF
+        5   IBUF
+        4   LUT1
+        4   OBUF
+

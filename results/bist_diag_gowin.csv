@@ -1,0 +1,5 @@
+file,dut,mode,f_khz,run,vectors,errors,pass,first_a,first_b,first_c0,first_carry_run,room_temp,unix_time
+gowin_dual_f54.fs,2,0,54000,0,1162261467,0,1,,,,,unmeasured,1795374418
+gowin_dual_f54.fs,2,0,54000,1,1162261467,0,1,,,,,unmeasured,1795374440
+gowin_trich_f12.fs,1,0,12000,0,1162261467,0,1,,,,,unmeasured,1795374539
+gowin_trich_f12.fs,1,0,12000,1,1162261467,0,1,,,,,unmeasured,1795374635

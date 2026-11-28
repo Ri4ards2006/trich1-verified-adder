@@ -1,0 +1,278 @@
+Info: Using uarch 'gowin' for device 'GW1NR-LV9QN88PC6/I5'
+
+Info: Cell O_psram_ck[0] not found
+Info: Cell O_psram_ck[1] not found
+Info: Cell O_psram_ck_n[0] not found
+Info: Cell O_psram_ck_n[1] not found
+Info: Cell O_psram_cs_n[0] not found
+Info: Cell O_psram_cs_n[1] not found
+Info: Cell O_psram_reset_n[0] not found
+Info: Cell O_psram_reset_n[1] not found
+Info: Cell IO_psram_dq[0] not found
+Info: Cell IO_psram_dq[1] not found
+Info: Cell IO_psram_dq[2] not found
+Info: Cell IO_psram_dq[3] not found
+Info: Cell IO_psram_dq[4] not found
+Info: Cell IO_psram_dq[5] not found
+Info: Cell IO_psram_dq[6] not found
+Info: Cell IO_psram_dq[7] not found
+Info: Cell IO_psram_dq[8] not found
+Info: Cell IO_psram_dq[9] not found
+Info: Cell IO_psram_dq[10] not found
+Info: Cell IO_psram_dq[11] not found
+Info: Cell IO_psram_dq[12] not found
+Info: Cell IO_psram_dq[13] not found
+Info: Cell IO_psram_dq[14] not found
+Info: Cell IO_psram_dq[15] not found
+Info: Cell IO_psram_rwds[0] not found
+Info: Cell IO_psram_rwds[1] not found
+Info: Reading constraints...
+Info: Create constant nets...
+Info: Modify LUTs...
+Info: Pack IOBs...
+Info: Pack I3C IOs...
+Info: Pack MIPI IOs...
+Info: Pack diff IOBs...
+Info: Pack FFs into IO cells...
+Info: Pack IODELAY...
+Info: Pack Input Edge Monitors...
+Info: Pack IO logic...
+Info: Pack DESER16 logic...
+Info: Pack GSR...
+Info: Pack HCLK cells...
+Info: Pack DLLDLYs...
+Info: Pack wide LUTs...
+Info: Packed MUX2_LUT8:2, MUX2_LU7:8, MUX2_LUT6:8, MUX2_LUT5:72
+Info: Pack ALUs...
+Info: Pack SSRAMs...
+Info: Constrained 120 LUTFF pairs.
+Info: Pack PLL...
+Info: Pack ADC...
+Info: Pack BSRAMs...
+Info: Pack DSP...
+Info: Pack INV...
+Info: Pack buffered nets...
+Info: Pack EMCU and UserFlash cells...
+Info: Pack UserFlash cells...
+Info: Pack DQCE cells...
+Info: Pack DCS cells...
+Info: Checksum: 0xeb436c64
+
+Info: Device utilisation:
+Info: 	                 VCC:       1/      1   100%
+Info: 	                 IOB:       8/    276     2%
+Info: 	                LUT4:    1411/   8640    16%
+Info: 	              OSER16:       0/     80     0%
+Info: 	              IDES16:       0/     80     0%
+Info: 	            IOLOGICI:       0/    276     0%
+Info: 	            IOLOGICO:       0/    276     0%
+Info: 	           MUX2_LUT5:     136/   4320     3%
+Info: 	           MUX2_LUT6:      32/   2160     1%
+Info: 	           MUX2_LUT7:      12/   1080     1%
+Info: 	           MUX2_LUT8:       2/   1080     0%
+Info: 	                 ALU:     668/   6480    10%
+Info: 	                 GND:       1/      1   100%
+Info: 	                 DFF:    1152/   6480    17%
+Info: 	           RAM16SDP4:       0/    270     0%
+Info: 	               BSRAM:       0/     26     0%
+Info: 	              ALU54D:       0/     10     0%
+Info: 	     MULTADDALU18X18:       0/     10     0%
+Info: 	        MULTALU18X18:       0/     10     0%
+Info: 	        MULTALU36X18:       0/     10     0%
+Info: 	           MULT36X36:       0/      5     0%
+Info: 	           MULT18X18:       2/     20    10%
+Info: 	             MULT9X9:       2/     40     5%
+Info: 	              PADD18:       0/     20     0%
+Info: 	               PADD9:       0/     40     0%
+Info: 	                 GSR:       1/      1   100%
+Info: 	                 OSC:       0/      1     0%
+Info: 	                rPLL:       1/      2    50%
+Info: 	           FLASH608K:       0/      1     0%
+Info: 	                BUFG:       0/     22     0%
+Info: 	                DQCE:       0/     24     0%
+Info: 	                 DCS:       0/      8     0%
+Info: 	               DHCEN:       0/     24     0%
+Info: 	              CLKDIV:       0/      8     0%
+Info: 	             CLKDIV2:       0/     16     0%
+Info: 	           MIPI_IBUF:       0/     22     0%
+Info: 	           MIPI_OBUF:       0/     20     0%
+
+Info: Running custom HCLK placer...
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 1682 cells, random placement wirelen = 60964.
+Info:     at initial placer iter 0, wirelen = 1008
+Info:     at initial placer iter 1, wirelen = 916
+Info:     at initial placer iter 2, wirelen = 929
+Info:     at initial placer iter 3, wirelen = 930
+Info: Running main analytical placer, max placement attempts per cell = 1478340.
+Info:     at iteration #1, type ALL: wirelen solved = 902, spread = 13396, legal = 21995; time = 0.57s
+Info:     at iteration #2, type ALL: wirelen solved = 1058, spread = 9576, legal = 17383; time = 0.23s
+Info:     at iteration #3, type ALL: wirelen solved = 1615, spread = 9162, legal = 16866; time = 0.20s
+Info:     at iteration #4, type ALL: wirelen solved = 1925, spread = 8365, legal = 14794; time = 0.36s
+Info:     at iteration #5, type ALL: wirelen solved = 2293, spread = 7336, legal = 15925; time = 0.53s
+Info:     at iteration #6, type ALL: wirelen solved = 2409, spread = 7782, legal = 15394; time = 0.58s
+Info:     at iteration #7, type ALL: wirelen solved = 2564, spread = 7959, legal = 14933; time = 0.66s
+Info:     at iteration #8, type ALL: wirelen solved = 2837, spread = 9044, legal = 15428; time = 0.59s
+Info:     at iteration #9, type ALL: wirelen solved = 3208, spread = 9743, legal = 15172; time = 0.36s
+Info: HeAP Placer Time: 4.76s
+Info:   of which solving equations: 0.95s
+Info:   of which spreading cells: 0.07s
+Info:   of which strict legalisation: 3.45s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 161, wirelen = 14794
+Info:   at iteration #5: temp = 0.000000, timing cost = 95, wirelen = 10908
+Info:   at iteration #10: temp = 0.000000, timing cost = 88, wirelen = 10010
+Info:   at iteration #15: temp = 0.000000, timing cost = 81, wirelen = 9608
+Info:   at iteration #20: temp = 0.000000, timing cost = 90, wirelen = 9338
+Info:   at iteration #25: temp = 0.000000, timing cost = 78, wirelen = 9036
+Info:   at iteration #28: temp = 0.000000, timing cost = 76, wirelen = 8980 
+Info: SA placement time 5.04s
+
+Info: Max frequency for clock 'u_tx.clk': 94.69 MHz (FAIL at 100.00 MHz)
+Info: Max frequency for clock    'clk_t': 169.72 MHz (PASS at 100.00 MHz)
+
+Info: Max delay posedge clk_t -> posedge u_tx.clk: 1.06 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 6 endpoint(s)
+Info:          + represents [1,6) endpoint(s)
+Info: [  -561,    -57) |+
+Info: [   -57,    447) |+
+Info: [   447,    951) |+
+Info: [   951,   1455) | 
+Info: [  1455,   1959) |+
+Info: [  1959,   2463) |+
+Info: [  2463,   2967) |+
+Info: [  2967,   3471) |+
+Info: [  3471,   3975) | 
+Info: [  3975,   4479) |*+
+Info: [  4479,   4983) |+
+Info: [  4983,   5487) |***+
+Info: [  5487,   5991) |******+
+Info: [  5991,   6495) |*******************+
+Info: [  6495,   6999) |***********************+
+Info: [  6999,   7503) |**************+
+Info: [  7503,   8007) |*************+
+Info: [  8007,   8511) |*************+
+Info: [  8511,   9015) |***********************+
+Info: [  9015,   9519) |************************************************************ 
+Info: Checksum: 0x134d8dc6
+Info: Routing globals...
+Info:     'u_tx.clk' net was routed using global resources only.
+Info:     'clk_t' net was routed using global resources only.
+Info:     'ffv_LUT2_I1_F' is routed using segments.
+Info:     'ci[3]' is routed using segments.
+Info:     'ci[2]' is routed using segments.
+Info:     'dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT2_F_I0[0]' is routed using segments.
+Info:     'ci_DFF_Q_4_D_LUT4_F_I0[0]' is routed using segments.
+Info:     'mm' is routed using segments.
+Info:     'A_DFFRE_Q_10_D_LUT3_F_I2[0]' is routed using segments.
+Info:     'restart_LUT2_I0_F[0]' is routed using segments.
+Info:     'ci_DFF_Q_5_D_LUT4_F_I1[3]' is routed using segments.
+Info:     'ci[5]' is routed using segments.
+Info:     'ci_DFF_Q_2_D_LUT4_F_I0[4]' is routed using segments.
+Info:     'mv' is routed using segments.
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 6756 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       35        724 |   35   724 |      5793|       0.57       0.57|
+Info:       2000 |       36       1617 |    1   893 |      4794|       0.52       1.09|
+Info:       3000 |       36       2515 |    0   898 |      3794|       0.76       1.85|
+Info:       4000 |       40       3403 |    4   888 |      2804|       0.53       2.39|
+Info:       5000 |       50       4265 |   10   862 |      1815|       0.58       2.97|
+Info:       6000 |       74       5113 |   24   848 |       844|       0.60       3.57|
+Info:       6889 |      108       5875 |   34   762 |         0|       0.74       4.31|
+Info: Routing complete.
+Info: Router1 time 4.31s
+Info: Checksum: 0x79d0e499
+
+Info: Critical path report for clock 'u_tx.clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.46  0.46 Source ci_DFF_Q_2.Q
+Info:    routing  2.25  2.71 Net ci[2] (9,8) -> (10,7)
+Info:                          Sink dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT2_F_I0_LUT4_I2_F_ALU_SUM_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM_LUT4_I2_F_LUT4_F_I1_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_F_1_I0_ALU_SUM_COUT_ALU_CIN_SUM_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_I1_F_LUT4_F_2_I3_LUT4_F_I3_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  3.53 Source dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT2_F_I0_LUT4_I2_F_ALU_SUM_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM_LUT4_I2_F_LUT4_F_I1_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_F_1_I0_ALU_SUM_COUT_ALU_CIN_SUM_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_I1_F_LUT4_F_2_I3_LUT4_F_I3_LUT4_F.F
+Info:    routing  1.53  5.07 Net dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT2_F_I0_LUT4_I2_F_ALU_SUM_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM_LUT4_I2_F_LUT4_F_I1_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_F_1_I0_ALU_SUM_COUT_ALU_CIN_SUM_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_I1_F_LUT4_F_2_I3_LUT4_F_I3[2] (10,7) -> (17,6)
+Info:                          Sink dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT2_F_I0_LUT4_I2_F_ALU_SUM_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM_LUT4_I2_F_LUT4_F_I1_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_F_1_I0_ALU_SUM_COUT_ALU_CIN_SUM_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_I1_F_LUT4_F_2_I3_LUT4_F_I3_LUT4_I2.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  5.89 Source dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT2_F_I0_LUT4_I2_F_ALU_SUM_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM_LUT4_I2_F_LUT4_F_I1_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_F_1_I0_ALU_SUM_COUT_ALU_CIN_SUM_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_I1_F_LUT4_F_2_I3_LUT4_F_I3_LUT4_I2.F
+Info:    routing  0.41  6.30 Net dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT2_F_I0_LUT4_I2_F_ALU_SUM_CIN_ALU_COUT_SUM_ALU_SUM_COUT_ALU_CIN_SUM_LUT4_I2_F_LUT4_F_I1_ALU_SUM_CIN_ALU_COUT_SUM_LUT2_F_1_I0_ALU_SUM_COUT_ALU_CIN_SUM_ALU_SUM_CIN_ALU_COUT_SUM_LUT4_I1_F_LUT4_F_2_I3_LUT4_F_I3_LUT4_I2_F[2] (17,6) -> (17,6)
+Info:                          Sink dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  7.12 Source dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT4_F.F
+Info:    routing  1.44  8.56 Net dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I1[2] (17,6) -> (18,10)
+Info:                          Sink dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT4_I3.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  1.10  9.66 Source dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT4_I3.F
+Info:    routing  2.01  11.67 Net dbyte_DFFRE_Q_2_D_MUX2_LUT6_O_I1_MUX2_LUT5_O_S0_LUT4_F_I2_LUT4_I3_F (18,10) -> (15,5)
+Info:                          Sink dbyte_DFFRE_Q_1.RESET
+Info:      setup  0.04  11.71 Source dbyte_DFFRE_Q_1.RESET
+Info: 4.07 ns logic, 7.65 ns routing
+
+Info: Critical path report for clock 'clk_t' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.46  0.46 Source err_DFFRE_Q_16.Q
+Info:    routing  0.41  0.87 Net err[15] (9,12) -> (9,12)
+Info:                          Sink sticky_fail_LUT4_I0_F_LUT4_F_1_I3_LUT4_F_2_I3_LUT4_F_1.I1
+Info:                          Defined in:
+Info:                               bist_top.v:186.16-186.19
+Info:      logic  1.10  1.97 Source sticky_fail_LUT4_I0_F_LUT4_F_1_I3_LUT4_F_2_I3_LUT4_F_1.F
+Info:    routing  0.41  2.38 Net sticky_fail_LUT4_I0_F_LUT4_F_1_I3_LUT4_F_2_I3[1] (9,12) -> (10,12)
+Info:                          Sink sticky_fail_LUT4_I0_F_LUT4_F_1_I3_LUT4_F_2.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  1.10  3.48 Source sticky_fail_LUT4_I0_F_LUT4_F_1_I3_LUT4_F_2.F
+Info:    routing  1.45  4.93 Net sticky_fail_LUT4_I0_F_LUT4_F_1_I3[3] (10,12) -> (11,16)
+Info:                          Sink sticky_fail_LUT4_I0_F_LUT4_F_1.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.62  5.55 Source sticky_fail_LUT4_I0_F_LUT4_F_1.F
+Info:    routing  0.89  6.44 Net sticky_fail_LUT4_I0_F[2] (11,16) -> (14,16)
+Info:                          Sink sticky_fail_DFFRE_Q_D_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  7.26 Source sticky_fail_DFFRE_Q_D_LUT4_F.F
+Info:    routing  0.00  7.26 Net sticky_fail_DFFRE_Q_D (14,16) -> (14,16)
+Info:                          Sink sticky_fail_DFFRE_Q.D
+Info:      setup  0.40  7.66 Source sticky_fail_DFFRE_Q.D
+Info: 4.50 ns logic, 3.16 ns routing
+
+Warning: Max frequency for clock 'u_tx.clk': 85.37 MHz (FAIL at 100.00 MHz)
+Info: Max frequency for clock    'clk_t': 130.50 MHz (PASS at 100.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ -1714,  -1217) |+
+Info: [ -1217,   -720) |+
+Info: [  -720,   -223) |*+
+Info: [  -223,    274) |*+
+Info: [   274,    771) | 
+Info: [   771,   1268) | 
+Info: [  1268,   1765) | 
+Info: [  1765,   2262) |+
+Info: [  2262,   2759) |*+
+Info: [  2759,   3256) |********+
+Info: [  3256,   3753) |*******************+
+Info: [  3753,   4250) |*********************************************+
+Info: [  4250,   4747) |*********************************+
+Info: [  4747,   5244) |************************************ 
+Info: [  5244,   5741) |************************************ 
+Info: [  5741,   6238) |************************************************************ 
+Info: [  6238,   6735) |*******************************+
+Info: [  6735,   7232) |*********************+
+Info: [  7232,   7729) |**************************+
+Info: [  7729,   8226) |************************+
+
+1 warning, 0 errors
+
+Info: Program finished normally.

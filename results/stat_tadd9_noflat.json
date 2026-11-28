@@ -1,0 +1,74 @@
+{
+   "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\tadd": {
+         "num_wires":         60,
+         "num_wire_bits":     132,
+         "num_pub_wires":     60,
+         "num_pub_wire_bits": 132,
+         "num_ports":         5,
+         "num_port_bits":     58,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         58,
+         "num_submodules":       9,
+         "num_cells_by_type": {
+            "IBUF": 38,
+            "OBUF": 20,
+            "tfa": 9
+         }
+      },
+      "\\tfa": {
+         "num_wires":         35,
+         "num_wire_bits":     46,
+         "num_pub_wires":     35,
+         "num_pub_wire_bits": 46,
+         "num_ports":         5,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         33,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "ALU": 3,
+            "GND": 1,
+            "LUT2": 1,
+            "LUT3": 4,
+            "LUT4": 13,
+            "MUX2_LUT5": 7,
+            "MUX2_LUT6": 3,
+            "VCC": 1
+         }
+      }
+   },
+      "design": {
+         "num_wires":         375,
+         "num_wire_bits":     546,
+         "num_pub_wires":     375,
+         "num_pub_wire_bits": 546,
+         "num_ports":         50,
+         "num_port_bits":     148,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         355,
+         "num_submodules":       9,
+         "num_cells_by_type": {
+            "ALU": 27,
+            "GND": 9,
+            "IBUF": 38,
+            "LUT2": 9,
+            "LUT3": 36,
+            "LUT4": 117,
+            "MUX2_LUT5": 63,
+            "MUX2_LUT6": 27,
+            "OBUF": 20,
+            "VCC": 9,
+            "tfa": 9
+         }
+      }
+}
+

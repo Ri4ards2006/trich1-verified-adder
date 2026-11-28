@@ -1,0 +1,5 @@
+file,dut,mode,f_khz,run,vectors,errors,pass,first_a,first_b,first_c0,first_carry_run,room_temp,unix_time
+noalu_dual_f27.fs,2,0,27000,0,1162261467,0,1,,,,,unmeasured,1795374079
+noalu_dual_f27.fs,2,0,27000,1,1162261467,0,1,,,,,unmeasured,1795374122
+noalu_trich_f12.fs,1,0,12000,0,1162261467,0,1,,,,,unmeasured,1795374220
+noalu_trich_f12.fs,1,0,12000,1,1162261467,0,1,,,,,unmeasured,1795374317

@@ -1,0 +1,44 @@
+{
+ "worst": [
+  {
+   "delay_ps": 9304.0,
+   "fmax_mhz": 107.48065348237317,
+   "endpoint": "ffi_DFFSE_Q_3/SET",
+   "startpoint": "rst_DFFS_Q/Q",
+   "path": [
+    "rst_DFFS_Q/Q",
+    "restart_LUT2_I1/I0",
+    "restart_LUT2_I1/F",
+    "ffi_DFFSE_Q_3/SET"
+   ]
+  },
+  {
+   "delay_ps": 9304.0,
+   "fmax_mhz": 107.48065348237317,
+   "endpoint": "ffi_DFFSE_Q_16/SET",
+   "startpoint": "rst_DFFS_Q/Q",
+   "path": [
+    "rst_DFFS_Q/Q",
+    "restart_LUT2_I1/I0",
+    "restart_LUT2_I1/F",
+    "ffi_DFFSE_Q_16/SET"
+   ]
+  },
+  {
+   "delay_ps": 9218.0,
+   "fmax_mhz": 108.48340203948796,
+   "endpoint": "ffi_DFFSE_Q_2/SET",
+   "startpoint": "rst_DFFS_Q/Q",
+   "path": [
+    "rst_DFFS_Q/Q",
+    "restart_LUT2_I1/I0",
+    "restart_LUT2_I1/F",
+    "ffi_DFFSE_Q_2/SET"
+   ]
+  }
+ ],
+ "lut_model_ps": 1098.0,
+ "modeled_luts": 1477,
+ "loops": 0,
+ "cells": 4150
+}

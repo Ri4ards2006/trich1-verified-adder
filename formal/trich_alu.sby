@@ -1,0 +1,21 @@
+[tasks]
+spec
+add_no_a1
+xor_vs_go
+
+[options]
+mode bmc
+depth 1
+
+[engines]
+smtbmc z3
+
+[script]
+add_no_a1: read -define ADD_NO_A1
+xor_vs_go: read -define XOR_VS_GO
+read -formal ternary_alu.v trich_alu_props.sv
+prep -top trich_alu_props
+
+[files]
+../rtl/trich/ternary_alu.v
+trich_alu_props.sv

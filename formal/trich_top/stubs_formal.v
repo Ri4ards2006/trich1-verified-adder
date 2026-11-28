@@ -1,0 +1,108 @@
+// formal stubs: every output of these modules is an unconstrained input to the proof ($anyseq)
+
+module dvi_transmitter(clk_p5, clk_pix, rst_n, tmds_r, tmds_g, tmds_b, tmds_clk_p, tmds_clk_n, tmds_d_p, tmds_d_n);
+input clk_p5;
+  wire clk_p5;
+  input clk_pix;
+  wire clk_pix;
+  input rst_n;
+  wire rst_n;
+  input [9:0] tmds_r;
+  wire [9:0] tmds_r;
+  input [9:0] tmds_g;
+  wire [9:0] tmds_g;
+  input [9:0] tmds_b;
+  wire [9:0] tmds_b;
+  output tmds_clk_p;
+  wire tmds_clk_p;
+  output tmds_clk_n;
+  wire tmds_clk_n;
+  output [2:0] tmds_d_p;
+  wire [2:0] tmds_d_p;
+  output [2:0] tmds_d_n;
+  wire [2:0] tmds_d_n;
+  assign tmds_clk_p = $anyseq;
+  assign tmds_clk_n = $anyseq;
+  assign tmds_d_p = $anyseq;
+  assign tmds_d_n = $anyseq;
+endmodule
+
+module tmds_encoder(clk, rst_n, data_in, c0, c1, de, tmds_out);
+input clk;
+  wire clk;
+  input rst_n;
+  wire rst_n;
+  input [7:0] data_in;
+  wire [7:0] data_in;
+  input c0;
+  wire c0;
+  input c1;
+  wire c1;
+  input de;
+  wire de;
+  output [9:0] tmds_out;
+  wire [9:0] tmds_out;
+  assign tmds_out = $anyseq;
+endmodule
+
+module uart_rx(clk, rst_n, rx_pin, rx_data, rx_valid);
+  parameter CLK_FREQ = 0;
+  parameter BAUD_RATE = 0;
+input clk;
+  wire clk;
+  input rst_n;
+  wire rst_n;
+  input rx_pin;
+  wire rx_pin;
+  output [7:0] rx_data;
+  wire [7:0] rx_data;
+  output rx_valid;
+  wire rx_valid;
+  assign rx_data = $anyseq;
+  assign rx_valid = $anyseq;
+endmodule
+
+module video_gen(clk_pix, rst_n, mode, reg_trits, alu_a, alu_b, alu_cin, alu_res, alu_cout, alu_op, last_uart_rx, frame_tick, hsync, vsync, de, pixel_r, pixel_g, pixel_b);
+input clk_pix;
+  wire clk_pix;
+  input rst_n;
+  wire rst_n;
+  input [1:0] mode;
+  wire [1:0] mode;
+  input [17:0] reg_trits;
+  wire [17:0] reg_trits;
+  input [1:0] alu_a;
+  wire [1:0] alu_a;
+  input [1:0] alu_b;
+  wire [1:0] alu_b;
+  input [1:0] alu_cin;
+  wire [1:0] alu_cin;
+  input [1:0] alu_res;
+  wire [1:0] alu_res;
+  input [1:0] alu_cout;
+  wire [1:0] alu_cout;
+  input [2:0] alu_op;
+  wire [2:0] alu_op;
+  input [7:0] last_uart_rx;
+  wire [7:0] last_uart_rx;
+  input [23:0] frame_tick;
+  wire [23:0] frame_tick;
+  output hsync;
+  wire hsync;
+  output vsync;
+  wire vsync;
+  output de;
+  wire de;
+  output [7:0] pixel_r;
+  wire [7:0] pixel_r;
+  output [7:0] pixel_g;
+  wire [7:0] pixel_g;
+  output [7:0] pixel_b;
+  wire [7:0] pixel_b;
+  assign hsync = $anyseq;
+  assign vsync = $anyseq;
+  assign de = $anyseq;
+  assign pixel_r = $anyseq;
+  assign pixel_g = $anyseq;
+  assign pixel_b = $anyseq;
+endmodule

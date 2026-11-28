@@ -1,0 +1,21 @@
+variant,n,W,report,fmax_line
+bin_cc,3,5,runs/bin_cc_n3/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+bin_cc,6,10,runs/bin_cc_n6/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+bin_cc,9,15,runs/bin_cc_n9/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+bin_cc,12,20,runs/bin_cc_n12/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+bin_cc,18,29,runs/bin_cc_n18/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+ter_tbl,3,5,runs/ter_tbl_n3/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+ter_tbl,6,10,runs/ter_tbl_n6/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+ter_tbl,9,15,runs/ter_tbl_n9/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+ter_tbl,12,20,runs/ter_tbl_n12/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+ter_tbl,18,29,runs/ter_tbl_n18/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+trich,3,5,runs/trich_n3/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+trich,6,10,runs/trich_n6/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+trich,9,15,runs/trich_n9/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+trich,12,20,runs/trich_n12/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+trich,18,29,runs/trich_n18/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+dual_cc,3,5,runs/dual_cc_n3/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+dual_cc,6,10,runs/dual_cc_n6/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+dual_cc,9,15,runs/dual_cc_n9/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+dual_cc,12,20,runs/dual_cc_n12/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 
+dual_cc,18,29,runs/dual_cc_n18/impl/pnr/bench.tr, clk Base 3.333 300.030MHz 0.000 1.666 clk 

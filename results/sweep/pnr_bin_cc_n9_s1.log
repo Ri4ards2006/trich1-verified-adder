@@ -1,0 +1,310 @@
+Info: Using uarch 'gowin' for device 'GW1NR-LV9QN88PC6/I5'
+
+Info: Cell O_psram_ck[0] not found
+Info: Cell O_psram_ck[1] not found
+Info: Cell O_psram_ck_n[0] not found
+Info: Cell O_psram_ck_n[1] not found
+Info: Cell O_psram_cs_n[0] not found
+Info: Cell O_psram_cs_n[1] not found
+Info: Cell O_psram_reset_n[0] not found
+Info: Cell O_psram_reset_n[1] not found
+Info: Cell IO_psram_dq[0] not found
+Info: Cell IO_psram_dq[1] not found
+Info: Cell IO_psram_dq[2] not found
+Info: Cell IO_psram_dq[3] not found
+Info: Cell IO_psram_dq[4] not found
+Info: Cell IO_psram_dq[5] not found
+Info: Cell IO_psram_dq[6] not found
+Info: Cell IO_psram_dq[7] not found
+Info: Cell IO_psram_dq[8] not found
+Info: Cell IO_psram_dq[9] not found
+Info: Cell IO_psram_dq[10] not found
+Info: Cell IO_psram_dq[11] not found
+Info: Cell IO_psram_dq[12] not found
+Info: Cell IO_psram_dq[13] not found
+Info: Cell IO_psram_dq[14] not found
+Info: Cell IO_psram_dq[15] not found
+Info: Cell IO_psram_rwds[0] not found
+Info: Cell IO_psram_rwds[1] not found
+Info: Reading constraints...
+Info: Create constant nets...
+Info: Modify LUTs...
+Info: Pack IOBs...
+Info: Pack I3C IOs...
+Info: Pack MIPI IOs...
+Info: Pack diff IOBs...
+Info: Pack FFs into IO cells...
+Info: Pack IODELAY...
+Info: Pack Input Edge Monitors...
+Info: Pack IO logic...
+Info: Pack DESER16 logic...
+Info: Pack GSR...
+Info: Pack HCLK cells...
+Info: Pack DLLDLYs...
+Info: Pack wide LUTs...
+Info: Packed MUX2_LUT8:1, MUX2_LU7:0, MUX2_LUT6:0, MUX2_LUT5:1
+Info: Pack ALUs...
+Info: Pack SSRAMs...
+Info: Constrained 1 LUTFF pairs.
+Info: Pack PLL...
+Info: Pack ADC...
+Info: Pack BSRAMs...
+Info: Pack DSP...
+Info: Pack INV...
+Info: Pack buffered nets...
+Info: Pack EMCU and UserFlash cells...
+Info: Pack UserFlash cells...
+Info: Pack DQCE cells...
+Info: Pack DCS cells...
+Info: Checksum: 0x8e576ac8
+
+Info: Device utilisation:
+Info: 	                 VCC:       1/      1   100%
+Info: 	                 IOB:       2/    276     0%
+Info: 	                LUT4:      39/   8640     0%
+Info: 	              OSER16:       0/     80     0%
+Info: 	              IDES16:       0/     80     0%
+Info: 	            IOLOGICI:       0/    276     0%
+Info: 	            IOLOGICO:       0/    276     0%
+Info: 	           MUX2_LUT5:       9/   4320     0%
+Info: 	           MUX2_LUT6:       4/   2160     0%
+Info: 	           MUX2_LUT7:       2/   1080     0%
+Info: 	           MUX2_LUT8:       1/   1080     0%
+Info: 	                 ALU:      18/   6480     0%
+Info: 	                 GND:       1/      1   100%
+Info: 	                 DFF:     174/   6480     2%
+Info: 	           RAM16SDP4:       0/    270     0%
+Info: 	               BSRAM:       0/     26     0%
+Info: 	              ALU54D:       0/     10     0%
+Info: 	     MULTADDALU18X18:       0/     10     0%
+Info: 	        MULTALU18X18:       0/     10     0%
+Info: 	        MULTALU36X18:       0/     10     0%
+Info: 	           MULT36X36:       0/      5     0%
+Info: 	           MULT18X18:       0/     20     0%
+Info: 	             MULT9X9:       0/     40     0%
+Info: 	              PADD18:       0/     20     0%
+Info: 	               PADD9:       0/     40     0%
+Info: 	                 GSR:       1/      1   100%
+Info: 	                 OSC:       0/      1     0%
+Info: 	                rPLL:       0/      2     0%
+Info: 	           FLASH608K:       0/      1     0%
+Info: 	                BUFG:       0/     22     0%
+Info: 	                DQCE:       0/     24     0%
+Info: 	                 DCS:       0/      8     0%
+Info: 	               DHCEN:       0/     24     0%
+Info: 	              CLKDIV:       0/      8     0%
+Info: 	             CLKDIV2:       0/     16     0%
+Info: 	           MIPI_IBUF:       0/     22     0%
+Info: 	           MIPI_OBUF:       0/     20     0%
+
+Info: Running custom HCLK placer...
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 179 cells, random placement wirelen = 4831.
+Info:     at initial placer iter 0, wirelen = 123
+Info:     at initial placer iter 1, wirelen = 133
+Info:     at initial placer iter 2, wirelen = 132
+Info:     at initial placer iter 3, wirelen = 133
+Info: Running main analytical placer, max placement attempts per cell = 10000.
+Info:     at iteration #1, type ALL: wirelen solved = 132, spread = 515, legal = 548; time = 0.01s
+Info:     at iteration #2, type ALL: wirelen solved = 127, spread = 338, legal = 431; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 129, spread = 309, legal = 340; time = 0.00s
+Info:     at iteration #4, type ALL: wirelen solved = 127, spread = 325, legal = 354; time = 0.00s
+Info:     at iteration #5, type ALL: wirelen solved = 131, spread = 322, legal = 378; time = 0.00s
+Info:     at iteration #6, type ALL: wirelen solved = 160, spread = 323, legal = 383; time = 0.00s
+Info:     at iteration #7, type ALL: wirelen solved = 159, spread = 304, legal = 386; time = 0.00s
+Info:     at iteration #8, type ALL: wirelen solved = 184, spread = 270, legal = 376; time = 0.00s
+Info: HeAP Placer Time: 0.17s
+Info:   of which solving equations: 0.04s
+Info:   of which spreading cells: 0.01s
+Info:   of which strict legalisation: 0.00s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 4, wirelen = 340
+Info:   at iteration #5: temp = 0.000000, timing cost = 2, wirelen = 288
+Info:   at iteration #5: temp = 0.000000, timing cost = 2, wirelen = 288 
+Info: SA placement time 0.04s
+
+Info: Max frequency for clock 'clk_IBUF_I_O': 257.00 MHz (PASS at 27.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 33146,  33298) |**+
+Info: [ 33298,  33450) |+
+Info: [ 33450,  33602) | 
+Info: [ 33602,  33754) |*+
+Info: [ 33754,  33906) |*+
+Info: [ 33906,  34058) |+
+Info: [ 34058,  34210) |+
+Info: [ 34210,  34362) |*+
+Info: [ 34362,  34514) |*+
+Info: [ 34514,  34666) | 
+Info: [ 34666,  34818) | 
+Info: [ 34818,  34970) | 
+Info: [ 34970,  35122) | 
+Info: [ 35122,  35274) | 
+Info: [ 35274,  35426) |+
+Info: [ 35426,  35578) | 
+Info: [ 35578,  35730) |**+
+Info: [ 35730,  35882) |******+
+Info: [ 35882,  36034) |******************+
+Info: [ 36034,  36186) |************************************************************ 
+Info: Checksum: 0x5a9f9a2d
+Info: Routing globals...
+Info:     'clk_IBUF_I_O' net was routed using global resources only.
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 543 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:        563 |       20        495 |   20   495 |         0|       0.12       0.12|
+Info: Routing complete.
+Info: Router1 time 0.12s
+Info: Checksum: 0x9481ef23
+
+Info: Critical path report for clock 'clk_IBUF_I_O' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.46  0.46 Source dut.b_DFF_Q_14.Q
+Info:    routing  0.89  1.35 Net dut.b[0] (1,6) -> (1,7)
+Info:                          Sink rout_DFF_Q_15_D_ALU_SUM.I1
+Info:                          Defined in:
+Info:                               rtl/badd.v:7.25-7.26
+Info:      logic  1.04  2.39 Source rout_DFF_Q_15_D_ALU_SUM.COUT
+Info:    routing  0.00  2.39 Net rout_DFF_Q_15_D_ALU_SUM_COUT (1,7) -> (1,7)
+Info:                          Sink rout_DFF_Q_14_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.45 Source rout_DFF_Q_14_D_ALU_SUM.COUT
+Info:    routing  0.00  2.45 Net rout_DFF_Q_14_D_ALU_SUM_COUT (1,7) -> (1,7)
+Info:                          Sink rout_DFF_Q_13_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.51 Source rout_DFF_Q_13_D_ALU_SUM.COUT
+Info:    routing  0.00  2.51 Net rout_DFF_Q_13_D_ALU_SUM_COUT (1,7) -> (1,7)
+Info:                          Sink rout_DFF_Q_12_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.56 Source rout_DFF_Q_12_D_ALU_SUM.COUT
+Info:    routing  0.00  2.56 Net rout_DFF_Q_12_D_ALU_SUM_COUT (1,7) -> (1,7)
+Info:                          Sink rout_DFF_Q_11_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.62 Source rout_DFF_Q_11_D_ALU_SUM.COUT
+Info:    routing  0.00  2.62 Net rout_DFF_Q_11_D_ALU_SUM_COUT (1,7) -> (2,7)
+Info:                          Sink rout_DFF_Q_10_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.68 Source rout_DFF_Q_10_D_ALU_SUM.COUT
+Info:    routing  0.00  2.68 Net rout_DFF_Q_10_D_ALU_SUM_COUT (2,7) -> (2,7)
+Info:                          Sink rout_DFF_Q_9_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.73 Source rout_DFF_Q_9_D_ALU_SUM.COUT
+Info:    routing  0.00  2.73 Net rout_DFF_Q_9_D_ALU_SUM_COUT (2,7) -> (2,7)
+Info:                          Sink rout_DFF_Q_8_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.79 Source rout_DFF_Q_8_D_ALU_SUM.COUT
+Info:    routing  0.00  2.79 Net rout_DFF_Q_8_D_ALU_SUM_COUT (2,7) -> (2,7)
+Info:                          Sink rout_DFF_Q_7_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.85 Source rout_DFF_Q_7_D_ALU_SUM.COUT
+Info:    routing  0.00  2.85 Net rout_DFF_Q_7_D_ALU_SUM_COUT (2,7) -> (2,7)
+Info:                          Sink rout_DFF_Q_6_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.91 Source rout_DFF_Q_6_D_ALU_SUM.COUT
+Info:    routing  0.00  2.91 Net rout_DFF_Q_6_D_ALU_SUM_COUT (2,7) -> (2,7)
+Info:                          Sink rout_DFF_Q_5_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  2.96 Source rout_DFF_Q_5_D_ALU_SUM.COUT
+Info:    routing  0.00  2.96 Net rout_DFF_Q_5_D_ALU_SUM_COUT (2,7) -> (3,7)
+Info:                          Sink rout_DFF_Q_4_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  3.02 Source rout_DFF_Q_4_D_ALU_SUM.COUT
+Info:    routing  0.00  3.02 Net rout_DFF_Q_4_D_ALU_SUM_COUT (3,7) -> (3,7)
+Info:                          Sink rout_DFF_Q_3_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  3.08 Source rout_DFF_Q_3_D_ALU_SUM.COUT
+Info:    routing  0.00  3.08 Net rout_DFF_Q_3_D_ALU_SUM_COUT (3,7) -> (3,7)
+Info:                          Sink rout_DFF_Q_2_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  3.13 Source rout_DFF_Q_2_D_ALU_SUM.COUT
+Info:    routing  0.00  3.13 Net rout_DFF_Q_2_D_ALU_SUM_COUT (3,7) -> (3,7)
+Info:                          Sink rout_DFF_Q_1_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.06  3.19 Source rout_DFF_Q_1_D_ALU_SUM.COUT
+Info:    routing  0.00  3.19 Net rout_DFF_Q_1_D_ALU_SUM_COUT (3,7) -> (3,7)
+Info:                          Sink rout_DFF_Q_D_ALU_SUM.CIN
+Info:                          Defined in:
+Info:                               rtl/badd.v:12.22-12.49
+Info:                               /share/gowin/arith_map.v:57.7-63.5
+Info:                               /share/gowin/cells_sim.v:1033.25-1033.29
+Info:      logic  0.56  3.75 Source rout_DFF_Q_D_ALU_SUM.SUM
+Info:    routing  0.00  3.75 Net rout_DFF_Q_D (3,7) -> (3,7)
+Info:                          Sink rout_DFF_Q.D
+Info:      setup  0.40  4.15 Source rout_DFF_Q.D
+Info: 3.26 ns logic, 0.89 ns routing
+
+Info: Max frequency for clock 'clk_IBUF_I_O': 240.79 MHz (PASS at 27.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 32884,  32933) |* 
+Info: [ 32933,  32982) |* 
+Info: [ 32982,  33031) |* 
+Info: [ 33031,  33080) |* 
+Info: [ 33080,  33129) | 
+Info: [ 33129,  33178) |* 
+Info: [ 33178,  33227) |* 
+Info: [ 33227,  33276) | 
+Info: [ 33276,  33325) |* 
+Info: [ 33325,  33374) |* 
+Info: [ 33374,  33423) |* 
+Info: [ 33423,  33472) |* 
+Info: [ 33472,  33521) |* 
+Info: [ 33521,  33570) |* 
+Info: [ 33570,  33619) | 
+Info: [ 33619,  33668) |* 
+Info: [ 33668,  33717) |* 
+Info: [ 33717,  33766) | 
+Info: [ 33766,  33815) | 
+Info: [ 33815,  33864) |* 
+
+Info: Program finished normally.

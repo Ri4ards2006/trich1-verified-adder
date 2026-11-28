@@ -1,0 +1,22 @@
+# Lean build
+lean/.lake/
+# Python
+__pycache__/
+*.pyc
+# Verilator / simulation builds
+obj/
+obj_dir/
+*.vcd
+*.fst
+# SymbiYosys work dirs
+formal/*/
+!formal/trich_top/
+# raw FPGA builds (only compressed .fs.xz are tracked: bist/quickstart, bist/openflow_evidence, bist/cinr)
+bist/out/*.fs
+*.fs
+!bist/quickstart/*.fs.xz
+# no papers in the code repo
+*.pdf
+# secrets
+.env
+*.key

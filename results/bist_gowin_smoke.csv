@@ -1,0 +1,3 @@
+file,dut,mode,f_khz,run,vectors,errors,pass,first_a,first_b,first_c0,first_carry_run,room_temp,unix_time
+dual_cc_single_f54.fs,2,0,54000,0,1162261467,0,1,,,,,20C,1795378390
+trich_single_f12.fs,1,0,12000,0,1162261467,0,1,,,,,20C,1795378489

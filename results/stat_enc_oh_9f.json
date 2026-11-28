@@ -1,0 +1,61 @@
+{
+   "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\tadd_oh": {
+         "num_wires":         1614,
+         "num_wire_bits":     2378,
+         "num_pub_wires":     1614,
+         "num_pub_wire_bits": 2378,
+         "num_ports":         5,
+         "num_port_bits":     87,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1840,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$scopeinfo": 9,
+            "GND": 1,
+            "IBUF": 57,
+            "LUT1": 503,
+            "LUT2": 141,
+            "LUT3": 153,
+            "LUT4": 233,
+            "MUX2_LUT5": 419,
+            "MUX2_LUT6": 185,
+            "MUX2_LUT7": 80,
+            "MUX2_LUT8": 29,
+            "OBUF": 30
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1614,
+         "num_wire_bits":     2378,
+         "num_pub_wires":     1614,
+         "num_pub_wire_bits": 2378,
+         "num_ports":         5,
+         "num_port_bits":     87,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1840,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$scopeinfo": 9,
+            "GND": 1,
+            "IBUF": 57,
+            "LUT1": 503,
+            "LUT2": 141,
+            "LUT3": 153,
+            "LUT4": 233,
+            "MUX2_LUT5": 419,
+            "MUX2_LUT6": 185,
+            "MUX2_LUT7": 80,
+            "MUX2_LUT8": 29,
+            "OBUF": 30
+         }
+      }
+}
+

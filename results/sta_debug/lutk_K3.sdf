@@ -1,0 +1,241 @@
+(DELAYFILE
+  (SDFVERSION "3.0")
+  (DESIGN "top")
+  (VENDOR "nextpnr")
+  (PROGRAM "nextpnr")
+  (DIVIDER /)
+  (TIMESCALE 1ps)
+  (CELL
+    (CELLTYPE "top")
+    (INSTANCE )
+    (DELAY
+      (ABSOLUTE
+        (INTERCONNECT r0_DFF_Q_passthrough_lut\$/F r0_DFF_Q/D (0:0:0) (0:0:0))
+        (INTERCONNECT r0_DFF_Q_1_passthrough_lut\$/F r0_DFF_Q_1/D (0:0:0) (0:0:0))
+        (INTERCONNECT r0_DFF_Q_2_passthrough_lut\$/F r0_DFF_Q_2/D (0:0:0) (0:0:0))
+        (INTERCONNECT r0_DFF_Q_3_passthrough_lut\$/F r0_DFF_Q_3/D (0:0:0) (0:0:0))
+        (INTERCONNECT \$PACKER_GND_DRV/G dout_OBUF_O_3/BOTTOM_IO_PORT_A (4000:4000:4000) (4000:4000:4000))
+        (INTERCONNECT \$PACKER_GND_DRV/G dout_OBUF_O_3/BOTTOM_IO_PORT_B (4000:4000:4000) (4000:4000:4000))
+        (INTERCONNECT \$PACKER_GND_DRV/G dout_OBUF_O_1/BOTTOM_IO_PORT_A (5000:5000:5000) (5000:5000:5000))
+        (INTERCONNECT \$PACKER_GND_DRV/G dout_OBUF_O_1/BOTTOM_IO_PORT_B (5000:5000:5000) (5000:5000:5000))
+        (INTERCONNECT \$PACKER_VCC_DRV/V GSR/GSRI (479:479:479) (479:479:479))
+        (INTERCONNECT r1_DFF_Q_3_D_LUT3_F/F r1_DFF_Q_3/D (0:0:0) (0:0:0))
+        (INTERCONNECT r1_DFF_Q_2_D_LUT3_F/F r1_DFF_Q_2/D (0:0:0) (0:0:0))
+        (INTERCONNECT r1_DFF_Q_1_D_LUT3_F/F r1_DFF_Q_1/D (0:0:0) (0:0:0))
+        (INTERCONNECT r1_DFF_Q_D_LUT3_F/F r1_DFF_Q/D (0:0:0) (0:0:0))
+        (INTERCONNECT r0_DFF_Q_3/Q r1_DFF_Q_1_D_LUT3_F/I0 (326:326:326) (326:326:326))
+        (INTERCONNECT r0_DFF_Q_3/Q r1_DFF_Q_2_D_LUT3_F/I0 (1217:1217:1217) (1217:1217:1217))
+        (INTERCONNECT r0_DFF_Q_3_D_IBUF_O/O r0_DFF_Q_3_passthrough_lut\$/I3 (1437:1437:1437) (1437:1437:1437))
+        (INTERCONNECT r0_DFF_Q_2/Q r1_DFF_Q_1_D_LUT3_F/I1 (326:326:326) (326:326:326))
+        (INTERCONNECT r0_DFF_Q_2/Q r1_DFF_Q_2_D_LUT3_F/I1 (1217:1217:1217) (1217:1217:1217))
+        (INTERCONNECT r0_DFF_Q_2/Q r1_DFF_Q_3_D_LUT3_F/I0 (891:891:891) (891:891:891))
+        (INTERCONNECT r0_DFF_Q_2/Q r1_DFF_Q_D_LUT3_F/I0 (891:891:891) (891:891:891))
+        (INTERCONNECT r0_DFF_Q_2_D_IBUF_O/O r0_DFF_Q_2_passthrough_lut\$/I3 (1284:1284:1284) (1284:1284:1284))
+        (INTERCONNECT r0_DFF_Q_1/Q r1_DFF_Q_1_D_LUT3_F/I2 (412:412:412) (412:412:412))
+        (INTERCONNECT r0_DFF_Q_1/Q r1_DFF_Q_2_D_LUT3_F/I2 (891:891:891) (891:891:891))
+        (INTERCONNECT r0_DFF_Q_1/Q r1_DFF_Q_3_D_LUT3_F/I1 (1217:1217:1217) (1217:1217:1217))
+        (INTERCONNECT r0_DFF_Q_1/Q r1_DFF_Q_D_LUT3_F/I1 (1217:1217:1217) (1217:1217:1217))
+        (INTERCONNECT r0_DFF_Q_1_D_IBUF_O/O r0_DFF_Q_1_passthrough_lut\$/I3 (479:479:479) (479:479:479))
+        (INTERCONNECT r0_DFF_Q/Q r1_DFF_Q_3_D_LUT3_F/I2 (412:412:412) (412:412:412))
+        (INTERCONNECT r0_DFF_Q/Q r1_DFF_Q_D_LUT3_F/I2 (412:412:412) (412:412:412))
+        (INTERCONNECT r0_DFF_Q_D_IBUF_O/O r0_DFF_Q_passthrough_lut\$/I3 (891:891:891) (891:891:891))
+        (INTERCONNECT r1_DFF_Q_3/Q dout_OBUF_O_3/I (805:805:805) (805:805:805))
+        (INTERCONNECT r1_DFF_Q_1/Q dout_OBUF_O_2/I (1437:1437:1437) (1437:1437:1437))
+        (INTERCONNECT r1_DFF_Q/Q dout_OBUF_O_1/I (1927:1927:1927) (1927:1927:1927))
+        (INTERCONNECT r1_DFF_Q_2/Q dout_OBUF_O/I (1601:1601:1601) (1601:1601:1601))
+        (INTERCONNECT clk_IBUF_I/O r0_DFF_Q/CLK (260:260:260) (260:260:260))
+        (INTERCONNECT clk_IBUF_I/O r0_DFF_Q_1/CLK (260:260:260) (260:260:260))
+        (INTERCONNECT clk_IBUF_I/O r0_DFF_Q_2/CLK (260:260:260) (260:260:260))
+        (INTERCONNECT clk_IBUF_I/O r0_DFF_Q_3/CLK (260:260:260) (260:260:260))
+        (INTERCONNECT clk_IBUF_I/O r1_DFF_Q/CLK (260:260:260) (260:260:260))
+        (INTERCONNECT clk_IBUF_I/O r1_DFF_Q_1/CLK (260:260:260) (260:260:260))
+        (INTERCONNECT clk_IBUF_I/O r1_DFF_Q_2/CLK (260:260:260) (260:260:260))
+        (INTERCONNECT clk_IBUF_I/O r1_DFF_Q_3/CLK (260:260:260) (260:260:260))
+      )
+    )
+  )
+  (CELL
+    (CELLTYPE "LUT4")
+    (INSTANCE r0_DFF_Q_passthrough_lut\$)
+    )
+  (CELL
+    (CELLTYPE "LUT4")
+    (INSTANCE r0_DFF_Q_1_passthrough_lut\$)
+    )
+  (CELL
+    (CELLTYPE "LUT4")
+    (INSTANCE r0_DFF_Q_2_passthrough_lut\$)
+    )
+  (CELL
+    (CELLTYPE "LUT4")
+    (INSTANCE r0_DFF_Q_3_passthrough_lut\$)
+    )
+  (CELL
+    (CELLTYPE "GSR")
+    (INSTANCE GSR)
+    )
+  (CELL
+    (CELLTYPE "GOWIN_VCC")
+    (INSTANCE \$PACKER_VCC_DRV)
+    )
+  (CELL
+    (CELLTYPE "GOWIN_GND")
+    (INSTANCE \$PACKER_GND_DRV)
+    )
+  (CELL
+    (CELLTYPE "LUT3")
+    (INSTANCE r1_DFF_Q_D_LUT3_F)
+    )
+  (CELL
+    (CELLTYPE "LUT3")
+    (INSTANCE r1_DFF_Q_3_D_LUT3_F)
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r1_DFF_Q_3)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "LUT3")
+    (INSTANCE r1_DFF_Q_2_D_LUT3_F)
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r1_DFF_Q_2)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "LUT3")
+    (INSTANCE r1_DFF_Q_1_D_LUT3_F)
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r1_DFF_Q_1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r1_DFF_Q)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "IBUF")
+    (INSTANCE r0_DFF_Q_D_IBUF_O)
+    )
+  (CELL
+    (CELLTYPE "IBUF")
+    (INSTANCE r0_DFF_Q_3_D_IBUF_O)
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r0_DFF_Q_3)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "IBUF")
+    (INSTANCE r0_DFF_Q_2_D_IBUF_O)
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r0_DFF_Q_2)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "IBUF")
+    (INSTANCE r0_DFF_Q_1_D_IBUF_O)
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r0_DFF_Q_1)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "DFF")
+    (INSTANCE r0_DFF_Q)
+    (DELAY
+      (ABSOLUTE
+        (IOPATH CLK Q (333:395:458) (333:395:458))
+      )
+    )
+    (TIMINGCHECK
+      (SETUPHOLD (posedge D) (posedge CLK) (250:324:399) (0:0:0))
+      (SETUPHOLD (negedge D) (posedge CLK) (250:324:399) (0:0:0))
+    )
+    )
+  (CELL
+    (CELLTYPE "OBUF")
+    (INSTANCE dout_OBUF_O_3)
+    )
+  (CELL
+    (CELLTYPE "OBUF")
+    (INSTANCE dout_OBUF_O_2)
+    )
+  (CELL
+    (CELLTYPE "OBUF")
+    (INSTANCE dout_OBUF_O_1)
+    )
+  (CELL
+    (CELLTYPE "OBUF")
+    (INSTANCE dout_OBUF_O)
+    )
+  (CELL
+    (CELLTYPE "IBUF")
+    (INSTANCE clk_IBUF_I)
+    )
+)

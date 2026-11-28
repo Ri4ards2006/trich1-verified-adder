@@ -1,0 +1,9 @@
+IO_LOC "clk" 52;
+IO_LOC "din[0]" 25;
+IO_LOC "din[1]" 26;
+IO_LOC "din[2]" 27;
+IO_LOC "din[3]" 28;
+IO_LOC "dout[0]" 29;
+IO_LOC "dout[1]" 30;
+IO_LOC "dout[2]" 33;
+IO_LOC "dout[3]" 34;

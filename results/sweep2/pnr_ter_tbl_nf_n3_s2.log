@@ -1,0 +1,170 @@
+Info: Using uarch 'gowin' for device 'GW1NR-LV9QN88PC6/I5'
+
+Info: Cell O_psram_ck[0] not found
+Info: Cell O_psram_ck[1] not found
+Info: Cell O_psram_ck_n[0] not found
+Info: Cell O_psram_ck_n[1] not found
+Info: Cell O_psram_cs_n[0] not found
+Info: Cell O_psram_cs_n[1] not found
+Info: Cell O_psram_reset_n[0] not found
+Info: Cell O_psram_reset_n[1] not found
+Info: Cell IO_psram_dq[0] not found
+Info: Cell IO_psram_dq[1] not found
+Info: Cell IO_psram_dq[2] not found
+Info: Cell IO_psram_dq[3] not found
+Info: Cell IO_psram_dq[4] not found
+Info: Cell IO_psram_dq[5] not found
+Info: Cell IO_psram_dq[6] not found
+Info: Cell IO_psram_dq[7] not found
+Info: Cell IO_psram_dq[8] not found
+Info: Cell IO_psram_dq[9] not found
+Info: Cell IO_psram_dq[10] not found
+Info: Cell IO_psram_dq[11] not found
+Info: Cell IO_psram_dq[12] not found
+Info: Cell IO_psram_dq[13] not found
+Info: Cell IO_psram_dq[14] not found
+Info: Cell IO_psram_dq[15] not found
+Info: Cell IO_psram_rwds[0] not found
+Info: Cell IO_psram_rwds[1] not found
+Info: Reading constraints...
+Info: Create constant nets...
+Info: Modify LUTs...
+Info: Pack IOBs...
+Info: Pack I3C IOs...
+Info: Pack MIPI IOs...
+Info: Pack diff IOBs...
+Info: Pack FFs into IO cells...
+Info: Pack IODELAY...
+Info: Pack Input Edge Monitors...
+Info: Pack IO logic...
+Info: Pack DESER16 logic...
+Info: Pack GSR...
+Info: Pack HCLK cells...
+Info: Pack DLLDLYs...
+Info: Pack wide LUTs...
+Info: Packed MUX2_LUT8:1, MUX2_LU7:0, MUX2_LUT6:12, MUX2_LUT5:0
+Info: Pack ALUs...
+Info: Pack SSRAMs...
+Info: Constrained 8 LUTFF pairs.
+Info: Pack PLL...
+Info: Pack ADC...
+Info: Pack BSRAMs...
+Info: Pack DSP...
+Info: Pack INV...
+Info: Pack buffered nets...
+Info: Pack EMCU and UserFlash cells...
+Info: Pack UserFlash cells...
+Info: Pack DQCE cells...
+Info: Pack DCS cells...
+Info: Checksum: 0x0289afce
+
+Info: Device utilisation:
+Info: 	                 VCC:       1/      1   100%
+Info: 	                 IOB:       2/    276     0%
+Info: 	                LUT4:      72/   8640     0%
+Info: 	              OSER16:       0/     80     0%
+Info: 	              IDES16:       0/     80     0%
+Info: 	            IOLOGICI:       0/    276     0%
+Info: 	            IOLOGICO:       0/    276     0%
+Info: 	           MUX2_LUT5:      32/   4320     0%
+Info: 	           MUX2_LUT6:      16/   2160     0%
+Info: 	           MUX2_LUT7:       2/   1080     0%
+Info: 	           MUX2_LUT8:       1/   1080     0%
+Info: 	                 ALU:       0/   6480     0%
+Info: 	                 GND:       1/      1   100%
+Info: 	                 DFF:     149/   6480     2%
+Info: 	           RAM16SDP4:       0/    270     0%
+Info: 	               BSRAM:       0/     26     0%
+Info: 	              ALU54D:       0/     10     0%
+Info: 	     MULTADDALU18X18:       0/     10     0%
+Info: 	        MULTALU18X18:       0/     10     0%
+Info: 	        MULTALU36X18:       0/     10     0%
+Info: 	           MULT36X36:       0/      5     0%
+Info: 	           MULT18X18:       0/     20     0%
+Info: 	             MULT9X9:       0/     40     0%
+Info: 	              PADD18:       0/     20     0%
+Info: 	               PADD9:       0/     40     0%
+Info: 	                 GSR:       1/      1   100%
+Info: 	                 OSC:       0/      1     0%
+Info: 	                rPLL:       0/      2     0%
+Info: 	           FLASH608K:       0/      1     0%
+Info: 	                BUFG:       0/     22     0%
+Info: 	                DQCE:       0/     24     0%
+Info: 	                 DCS:       0/      8     0%
+Info: 	               DHCEN:       0/     24     0%
+Info: 	              CLKDIV:       0/      8     0%
+Info: 	             CLKDIV2:       0/     16     0%
+Info: 	           MIPI_IBUF:       0/     22     0%
+Info: 	           MIPI_OBUF:       0/     20     0%
+
+Info: Running custom HCLK placer...
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 162 cells, random placement wirelen = 4468.
+Info:     at initial placer iter 0, wirelen = 115
+Info:     at initial placer iter 1, wirelen = 89
+Info:     at initial placer iter 2, wirelen = 89
+Info:     at initial placer iter 3, wirelen = 89
+Info: Running main analytical placer, max placement attempts per cell = 10000.
+Info:     at iteration #1, type ALL: wirelen solved = 89, spread = 282, legal = 368; time = 0.01s
+Info:     at iteration #2, type ALL: wirelen solved = 113, spread = 268, legal = 344; time = 0.01s
+Info:     at iteration #3, type ALL: wirelen solved = 111, spread = 240, legal = 354; time = 0.01s
+Info:     at iteration #4, type ALL: wirelen solved = 125, spread = 242, legal = 399; time = 0.01s
+Info:     at iteration #5, type ALL: wirelen solved = 135, spread = 260, legal = 351; time = 0.01s
+Info:     at iteration #6, type ALL: wirelen solved = 129, spread = 206, legal = 404; time = 0.01s
+Info:     at iteration #7, type ALL: wirelen solved = 133, spread = 266, legal = 352; time = 0.01s
+Info: HeAP Placer Time: 0.19s
+Info:   of which solving equations: 0.05s
+Info:   of which spreading cells: 0.01s
+Info:   of which strict legalisation: 0.01s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 11, wirelen = 344
+Info:   at iteration #5: temp = 0.000000, timing cost = 6, wirelen = 294
+Info:   at iteration #10: temp = 0.000000, timing cost = 5, wirelen = 264
+Info:   at iteration #15: temp = 0.000000, timing cost = 5, wirelen = 251
+Info:   at iteration #20: temp = 0.000000, timing cost = 5, wirelen = 238
+Info:   at iteration #21: temp = 0.000000, timing cost = 5, wirelen = 234 
+Info: SA placement time 0.20s
+
+Info: Max frequency for clock 'clk_IBUF_I_O': 131.03 MHz (PASS at 27.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 29405,  29744) |*+
+Info: [ 29744,  30083) |+
+Info: [ 30083,  30422) | 
+Info: [ 30422,  30761) | 
+Info: [ 30761,  31100) |+
+Info: [ 31100,  31439) | 
+Info: [ 31439,  31778) |+
+Info: [ 31778,  32117) | 
+Info: [ 32117,  32456) | 
+Info: [ 32456,  32795) | 
+Info: [ 32795,  33134) | 
+Info: [ 33134,  33473) |+
+Info: [ 33473,  33812) | 
+Info: [ 33812,  34151) | 
+Info: [ 34151,  34490) | 
+Info: [ 34490,  34829) | 
+Info: [ 34829,  35168) | 
+Info: [ 35168,  35507) |+
+Info: [ 35507,  35846) |***+
+Info: [ 35846,  36185) |************************************************************ 
+Info: Checksum: 0x21481702
+Info: Routing globals...
+Info:     'clk_IBUF_I_O' net was routed using global resources only.
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 676 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:        677 |        1        574 |    1   574 |         0|       0.18       0.18|
+Info: Routing complete.
+Info: Router1 time 0.18s
+Info: Checksum: 0xf577aa67
+
+Info: No Fmax available; no interior timing paths found in design.
+
+Info: Program finished normally.

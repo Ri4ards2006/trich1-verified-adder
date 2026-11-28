@@ -1,0 +1,32 @@
+{
+ "worst": [
+  {
+   "delay_ps": 4927.0,
+   "fmax_mhz": 202.96326364927947,
+   "endpoint": "rout_DFF_Q_9/D",
+   "startpoint": "dut.b_DFF_Q_13/Q",
+   "path": [
+    "dut.b_DFF_Q_13/Q",
+    "rout_DFF_Q_14_D_ALU_SUM/I1",
+    "rout_DFF_Q_14_D_ALU_SUM/COUT",
+    "rout_DFF_Q_13_D_ALU_SUM/CIN",
+    "rout_DFF_Q_13_D_ALU_SUM/COUT",
+    "rout_DFF_Q_12_D_ALU_SUM/CIN",
+    "rout_DFF_Q_12_D_ALU_SUM/COUT",
+    "rout_DFF_Q_11_D_ALU_SUM/CIN",
+    "rout_DFF_Q_11_D_ALU_SUM/COUT",
+    "rout_DFF_Q_10_D_ALU_SUM/CIN",
+    "rout_DFF_Q_10_D_ALU_SUM/COUT",
+    "rout_DFF_Q_9_D_ALU_SUM/CIN",
+    "rout_DFF_Q_9_D_ALU_SUM/SUM",
+    "rout_DFF_Q_9_passthrough_lut\\$/I3",
+    "rout_DFF_Q_9_passthrough_lut\\$/F",
+    "rout_DFF_Q_9/D"
+   ]
+  }
+ ],
+ "lut_model_ps": 1098.0,
+ "modeled_luts": 162,
+ "loops": 0,
+ "cells": 394
+}

@@ -1,0 +1,12 @@
+variant,LUT,ALU,MUX2,cells
+badd15_alu,0,16,0,"{'ALU': 16, 'GND': 1, 'IBUF': 31, 'OBUF': 16, 'VCC': 1}"
+badd15_lut,75,0,40,"{'GND': 1, 'IBUF': 31, 'LUT1': 14, 'LUT2': 9, 'LUT3': 12, 'LUT4': 40, 'MUX2_LUT5': 26, 'MUX2_LUT6': 10, 'MUX2_LUT7': 3, 'MUX2_LUT8': 1, 'OBUF': 16}"
+bsub15_alu,0,15,0,"{'ALU': 15, 'GND': 1, 'IBUF': 30, 'OBUF': 15, 'VCC': 1}"
+bsub15_lut,106,0,74,"{'GND': 1, 'IBUF': 30, 'LUT1': 42, 'LUT2': 13, 'LUT3': 17, 'LUT4': 34, 'MUX2_LUT5': 43, 'MUX2_LUT6': 18, 'MUX2_LUT7': 9, 'MUX2_LUT8': 4, 'OBUF': 15}"
+tadd9,141,27,52,"{'$scopeinfo': 9, 'ALU': 27, 'GND': 1, 'IBUF': 38, 'LUT2': 49, 'LUT3': 34, 'LUT4': 58, 'MUX2_LUT5': 42, 'MUX2_LUT6': 8, 'MUX2_LUT7': 2, 'OBUF': 20, 'VCC': 1}"
+tadd9_noflat,162,27,90,"{'ALU': 27, 'GND': 9, 'IBUF': 38, 'LUT2': 9, 'LUT3': 36, 'LUT4': 117, 'MUX2_LUT5': 63, 'MUX2_LUT6': 27, 'OBUF': 20, 'VCC': 9, 'tfa': 9}"
+tadd_tbl,337,0,267,"{'$scopeinfo': 9, 'GND': 1, 'IBUF': 38, 'LUT1': 127, 'LUT2': 35, 'LUT3': 18, 'LUT4': 157, 'MUX2_LUT5': 151, 'MUX2_LUT6': 73, 'MUX2_LUT7': 30, 'MUX2_LUT8': 13, 'OBUF': 20}"
+tadd_tbl_noflat,144,0,108,"{'GND': 9, 'IBUF': 38, 'LUT1': 27, 'LUT2': 9, 'LUT4': 108, 'MUX2_LUT5': 72, 'MUX2_LUT6': 36, 'OBUF': 20, 'tfa': 9}"
+tfa_cell,18,3,10,"{'ALU': 3, 'GND': 1, 'IBUF': 6, 'LUT2': 1, 'LUT3': 4, 'LUT4': 13, 'MUX2_LUT5': 7, 'MUX2_LUT6': 3, 'OBUF': 4, 'VCC': 1}"
+tfa_tbl,16,0,12,"{'GND': 1, 'IBUF': 6, 'LUT1': 3, 'LUT2': 1, 'LUT4': 12, 'MUX2_LUT5': 8, 'MUX2_LUT6': 4, 'OBUF': 4}"
+tsub9,117,27,35,"{'$scopeinfo': 10, 'ALU': 27, 'GND': 1, 'IBUF': 38, 'LUT2': 11, 'LUT3': 43, 'LUT4': 63, 'MUX2_LUT5': 29, 'MUX2_LUT6': 6, 'OBUF': 20, 'VCC': 1}"

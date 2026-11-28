@@ -1,0 +1,28 @@
+
+3. Printing statistics.
+
+=== val4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      114 wires
+      359 wire bits
+      114 public wires
+      359 public wire bits
+        2 ports
+        2 port bits
+      309 cells
+       32   ALU
+      195   DFF
+        1   DFFS
+        1   GND
+        1   IBUF
+       12   LUT1
+        4   LUT2
+       50   LUT4
+        8   MUX2_LUT5
+        2   MUX2_LUT6
+        1   MUX2_LUT7
+        1   OBUF
+        1   VCC
+

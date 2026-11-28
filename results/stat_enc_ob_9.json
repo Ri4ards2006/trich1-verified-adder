@@ -1,0 +1,70 @@
+{
+   "creator": "Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+   "invocation": "stat -json ",
+   "modules": {
+      "\\tadd_ob": {
+         "num_wires":         60,
+         "num_wire_bits":     132,
+         "num_pub_wires":     60,
+         "num_pub_wire_bits": 132,
+         "num_ports":         5,
+         "num_port_bits":     58,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         58,
+         "num_submodules":       9,
+         "num_cells_by_type": {
+            "IBUF": 38,
+            "OBUF": 20,
+            "tfa_ob": 9
+         }
+      },
+      "\\tfa_ob": {
+         "num_wires":         30,
+         "num_wire_bits":     35,
+         "num_pub_wires":     30,
+         "num_pub_wire_bits": 35,
+         "num_ports":         5,
+         "num_port_bits":     10,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         29,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "GND": 1,
+            "LUT1": 1,
+            "LUT2": 1,
+            "LUT4": 14,
+            "MUX2_LUT5": 8,
+            "MUX2_LUT6": 4
+         }
+      }
+   },
+      "design": {
+         "num_wires":         330,
+         "num_wire_bits":     447,
+         "num_pub_wires":     330,
+         "num_pub_wire_bits": 447,
+         "num_ports":         50,
+         "num_port_bits":     148,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         319,
+         "num_submodules":       9,
+         "num_cells_by_type": {
+            "GND": 9,
+            "IBUF": 38,
+            "LUT1": 9,
+            "LUT2": 9,
+            "LUT4": 126,
+            "MUX2_LUT5": 72,
+            "MUX2_LUT6": 36,
+            "OBUF": 20,
+            "tfa_ob": 9
+         }
+      }
+}
+

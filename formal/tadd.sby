@@ -1,0 +1,22 @@
+[tasks]
+prove
+mutant
+
+[options]
+mode bmc
+depth 1
+mutant: expect fail
+
+[engines]
+smtbmc z3
+
+[script]
+prove:  read -formal tfa.v tadd.v tadd_props.sv
+mutant: read -define MUTANT
+mutant: read -formal tfa.v tadd.v tadd_props.sv
+prep -top tadd_props
+
+[files]
+../rtl/tfa.v
+../rtl/tadd.v
+tadd_props.sv

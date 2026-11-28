@@ -1,0 +1,16 @@
+variant,seed,fmax_post_route_mhz
+badd15_alu,1,242.48
+badd15_lut,1,129.27
+tadd9_arith,1,NONE
+tadd9_tbl,1,56.92
+tadd9_tbl_nf,1,NONE
+badd15_alu,2,264.41
+badd15_lut,2,120.47
+tadd9_arith,2,NONE
+tadd9_tbl,2,58.03
+tadd9_tbl_nf,2,NONE
+badd15_alu,3,256.67
+badd15_lut,3,121.45
+tadd9_arith,3,NONE
+tadd9_tbl,3,54.03
+tadd9_tbl_nf,3,NONE

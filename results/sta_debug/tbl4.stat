@@ -1,0 +1,26 @@
+
+7. Printing statistics.
+
+=== bench ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      514 wires
+      823 wire bits
+      514 public wires
+      823 public wire bits
+        2 ports
+        2 port bits
+      726 cells
+       10   $scopeinfo
+      182   DFF
+        1   DFFS
+        1   GND
+        1   IBUF
+      310   LUT4
+      128   MUX2_LUT5
+       61   MUX2_LUT6
+       23   MUX2_LUT7
+        8   MUX2_LUT8
+        1   OBUF
+

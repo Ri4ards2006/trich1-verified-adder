@@ -1,0 +1,469 @@
+Info: Using uarch 'gowin' for device 'GW1NR-LV9QN88PC6/I5'
+
+Info: Cell O_psram_ck[0] not found
+Info: Cell O_psram_ck[1] not found
+Info: Cell O_psram_ck_n[0] not found
+Info: Cell O_psram_ck_n[1] not found
+Info: Cell O_psram_cs_n[0] not found
+Info: Cell O_psram_cs_n[1] not found
+Info: Cell O_psram_reset_n[0] not found
+Info: Cell O_psram_reset_n[1] not found
+Info: Cell IO_psram_dq[0] not found
+Info: Cell IO_psram_dq[1] not found
+Info: Cell IO_psram_dq[2] not found
+Info: Cell IO_psram_dq[3] not found
+Info: Cell IO_psram_dq[4] not found
+Info: Cell IO_psram_dq[5] not found
+Info: Cell IO_psram_dq[6] not found
+Info: Cell IO_psram_dq[7] not found
+Info: Cell IO_psram_dq[8] not found
+Info: Cell IO_psram_dq[9] not found
+Info: Cell IO_psram_dq[10] not found
+Info: Cell IO_psram_dq[11] not found
+Info: Cell IO_psram_dq[12] not found
+Info: Cell IO_psram_dq[13] not found
+Info: Cell IO_psram_dq[14] not found
+Info: Cell IO_psram_dq[15] not found
+Info: Cell IO_psram_rwds[0] not found
+Info: Cell IO_psram_rwds[1] not found
+Info: Reading constraints...
+Info: Create constant nets...
+Info: Modify LUTs...
+Info: Pack IOBs...
+Info: Pack I3C IOs...
+Info: Pack MIPI IOs...
+Info: Pack diff IOBs...
+Info: Pack FFs into IO cells...
+Info: Pack IODELAY...
+Info: Pack Input Edge Monitors...
+Info: Pack IO logic...
+Info: Pack DESER16 logic...
+Info: Pack GSR...
+Info: Pack HCLK cells...
+Info: Pack DLLDLYs...
+Info: Pack wide LUTs...
+Info: Packed MUX2_LUT8:14, MUX2_LU7:19, MUX2_LUT6:27, MUX2_LUT5:19
+Info: Pack ALUs...
+Info: Pack SSRAMs...
+Info: Constrained 54 LUTFF pairs.
+Info: Pack PLL...
+Info: Pack ADC...
+Info: Pack BSRAMs...
+Info: Pack DSP...
+Info: Pack INV...
+Info: Pack buffered nets...
+Info: Pack EMCU and UserFlash cells...
+Info: Pack UserFlash cells...
+Info: Pack DQCE cells...
+Info: Pack DCS cells...
+Info: Checksum: 0x20bf97be
+
+Info: Device utilisation:
+Info: 	                 VCC:       1/      1   100%
+Info: 	                 IOB:       2/    276     0%
+Info: 	                LUT4:     682/   8640     7%
+Info: 	              OSER16:       0/     80     0%
+Info: 	              IDES16:       0/     80     0%
+Info: 	            IOLOGICI:       0/    276     0%
+Info: 	            IOLOGICO:       0/    276     0%
+Info: 	           MUX2_LUT5:     261/   4320     6%
+Info: 	           MUX2_LUT6:     121/   2160     5%
+Info: 	           MUX2_LUT7:      47/   1080     4%
+Info: 	           MUX2_LUT8:      14/   1080     1%
+Info: 	                 ALU:       0/   6480     0%
+Info: 	                 GND:       1/      1   100%
+Info: 	                 DFF:     239/   6480     3%
+Info: 	           RAM16SDP4:       0/    270     0%
+Info: 	               BSRAM:       0/     26     0%
+Info: 	              ALU54D:       0/     10     0%
+Info: 	     MULTADDALU18X18:       0/     10     0%
+Info: 	        MULTALU18X18:       0/     10     0%
+Info: 	        MULTALU36X18:       0/     10     0%
+Info: 	           MULT36X36:       0/      5     0%
+Info: 	           MULT18X18:       0/     20     0%
+Info: 	             MULT9X9:       0/     40     0%
+Info: 	              PADD18:       0/     20     0%
+Info: 	               PADD9:       0/     40     0%
+Info: 	                 GSR:       1/      1   100%
+Info: 	                 OSC:       0/      1     0%
+Info: 	                rPLL:       0/      2     0%
+Info: 	           FLASH608K:       0/      1     0%
+Info: 	                BUFG:       0/     22     0%
+Info: 	                DQCE:       0/     24     0%
+Info: 	                 DCS:       0/      8     0%
+Info: 	               DHCEN:       0/     24     0%
+Info: 	              CLKDIV:       0/      8     0%
+Info: 	             CLKDIV2:       0/     16     0%
+Info: 	           MIPI_IBUF:       0/     22     0%
+Info: 	           MIPI_OBUF:       0/     20     0%
+
+Info: Running custom HCLK placer...
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 424 cells, random placement wirelen = 15995.
+Info:     at initial placer iter 0, wirelen = 240
+Info:     at initial placer iter 1, wirelen = 146
+Info:     at initial placer iter 2, wirelen = 145
+Info:     at initial placer iter 3, wirelen = 145
+Info: Running main analytical placer, max placement attempts per cell = 234270.
+Info:     at iteration #1, type ALL: wirelen solved = 145, spread = 1668, legal = 3617; time = 0.06s
+Info:     at iteration #2, type ALL: wirelen solved = 328, spread = 1377, legal = 3532; time = 0.07s
+Info:     at iteration #3, type ALL: wirelen solved = 417, spread = 1509, legal = 3503; time = 0.06s
+Info:     at iteration #4, type ALL: wirelen solved = 454, spread = 1642, legal = 3669; time = 0.12s
+Info:     at iteration #5, type ALL: wirelen solved = 508, spread = 1399, legal = 2905; time = 0.06s
+Info:     at iteration #6, type ALL: wirelen solved = 479, spread = 1420, legal = 3121; time = 0.04s
+Info:     at iteration #7, type ALL: wirelen solved = 618, spread = 1466, legal = 2916; time = 0.06s
+Info:     at iteration #8, type ALL: wirelen solved = 598, spread = 1636, legal = 2758; time = 0.04s
+Info:     at iteration #9, type ALL: wirelen solved = 701, spread = 1340, legal = 2736; time = 0.06s
+Info:     at iteration #10, type ALL: wirelen solved = 609, spread = 1714, legal = 3121; time = 0.04s
+Info:     at iteration #11, type ALL: wirelen solved = 824, spread = 1480, legal = 2725; time = 0.04s
+Info:     at iteration #12, type ALL: wirelen solved = 692, spread = 1714, legal = 2957; time = 0.04s
+Info:     at iteration #13, type ALL: wirelen solved = 881, spread = 1544, legal = 3020; time = 0.04s
+Info:     at iteration #14, type ALL: wirelen solved = 843, spread = 1695, legal = 2701; time = 0.03s
+Info:     at iteration #15, type ALL: wirelen solved = 950, spread = 1437, legal = 2380; time = 0.03s
+Info:     at iteration #16, type ALL: wirelen solved = 947, spread = 1546, legal = 2576; time = 0.05s
+Info:     at iteration #17, type ALL: wirelen solved = 963, spread = 1414, legal = 2133; time = 0.03s
+Info:     at iteration #18, type ALL: wirelen solved = 937, spread = 1490, legal = 2438; time = 0.04s
+Info:     at iteration #19, type ALL: wirelen solved = 979, spread = 1594, legal = 2529; time = 0.03s
+Info:     at iteration #20, type ALL: wirelen solved = 945, spread = 1934, legal = 2858; time = 0.03s
+Info:     at iteration #21, type ALL: wirelen solved = 1172, spread = 1682, legal = 2544; time = 0.03s
+Info:     at iteration #22, type ALL: wirelen solved = 1022, spread = 1657, legal = 2394; time = 0.03s
+Info: HeAP Placer Time: 1.28s
+Info:   of which solving equations: 0.47s
+Info:   of which spreading cells: 0.04s
+Info:   of which strict legalisation: 0.59s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 149, wirelen = 2133
+Info:   at iteration #5: temp = 0.000000, timing cost = 101, wirelen = 1596
+Info:   at iteration #10: temp = 0.000000, timing cost = 96, wirelen = 1477
+Info:   at iteration #15: temp = 0.000000, timing cost = 91, wirelen = 1403
+Info:   at iteration #20: temp = 0.000000, timing cost = 87, wirelen = 1360
+Info:   at iteration #25: temp = 0.000000, timing cost = 86, wirelen = 1335
+Info:   at iteration #30: temp = 0.000000, timing cost = 86, wirelen = 1326
+Info:   at iteration #30: temp = 0.000000, timing cost = 86, wirelen = 1326 
+Info: SA placement time 1.83s
+
+Info: Max frequency for clock 'clk_IBUF_I_O': 37.80 MHz (PASS at 27.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 2 endpoint(s)
+Info:          + represents [1,2) endpoint(s)
+Info: [ 10579,  11860) |*+
+Info: [ 11860,  13141) |*+
+Info: [ 13141,  14422) |*+
+Info: [ 14422,  15703) |+
+Info: [ 15703,  16984) |+
+Info: [ 16984,  18265) |*+
+Info: [ 18265,  19546) | 
+Info: [ 19546,  20827) |+
+Info: [ 20827,  22108) |*+
+Info: [ 22108,  23389) | 
+Info: [ 23389,  24670) |+
+Info: [ 24670,  25951) |+
+Info: [ 25951,  27232) |+
+Info: [ 27232,  28513) |*+
+Info: [ 28513,  29794) | 
+Info: [ 29794,  31075) |+
+Info: [ 31075,  32356) |+
+Info: [ 32356,  33637) | 
+Info: [ 33637,  34918) |+
+Info: [ 34918,  36199) |************************************************************ 
+Info: Checksum: 0xd5d7ebae
+Info: Routing globals...
+Info:     'clk_IBUF_I_O' net was routed using global resources only.
+Info:     'rout_DFFR_Q_37_D_MUX2_LUT6_O_S0[1]' is routed using segments.
+Info:     'rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0[2]' is routed using segments.
+Info:     'rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O[2]' is routed using segments.
+Info:     'rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O[3]' is routed using segments.
+Info:     'rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0[3]' is routed using segments.
+Info:     'rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0[0]' is routed using segments.
+Info:     'rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2[1]' is routed using segments.
+Info:     'rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2[0]' is routed using segments.
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 3328 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       69        930 |   69   930 |      2543|       0.63       0.63|
+Info:       2000 |       79       1327 |   10   397 |      1561|       0.14       0.76|
+Info:       3000 |       87       2149 |    8   822 |       573|       0.35       1.11|
+Info:       3606 |      101       2619 |   14   470 |         0|       0.19       1.30|
+Info: Routing complete.
+Info: Router1 time 1.30s
+Info: Checksum: 0x9f817116
+
+Info: Critical path report for clock 'clk_IBUF_I_O' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  0.46  0.46 Source dut.a_DFF_Q_8.Q
+Info:    routing  0.89  1.35 Net rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_1_S0[1] (11,4) -> (10,3)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  1.10  2.45 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.F
+Info:    routing  0.00  2.45 Net rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 (10,3) -> (10,3)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:171.43-171.68
+Info:                               /share/gowin/cells_map.v:165.42-165.67
+Info:                               /share/gowin/cells_map.v:159.41-159.66
+Info:                               /share/gowin/cells_map.v:151.13-151.15
+Info:      logic  0.50  2.95 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O.O
+Info:    routing  0.00  2.95 Net rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1 (10,3) -> (10,3)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:171.43-171.68
+Info:                               /share/gowin/cells_map.v:165.42-165.67
+Info:                               /share/gowin/cells_map.v:157.13-157.15
+Info:      logic  0.50  3.45 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  3.45 Net rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O_I1 (10,3) -> (10,3)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:171.43-171.68
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  3.95 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1_MUX2_LUT7_O.O
+Info:    routing  0.00  3.95 Net rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_I1 (10,3) -> (10,3)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:169.13-169.15
+Info:      logic  0.50  4.45 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0.O
+Info:    routing  1.22  5.67 Net rout_DFFR_Q_33_D_LUT4_F_1_I3[0] (10,3) -> (9,2)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1_I1_MUX2_LUT5_O_I1_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  6.49 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1_I1_MUX2_LUT5_O_I1_LUT4_F.F
+Info:    routing  0.00  6.49 Net rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1_I1_MUX2_LUT5_O_I1 (9,2) -> (9,2)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1_I1_MUX2_LUT5_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:159.41-159.66
+Info:                               /share/gowin/cells_map.v:151.13-151.15
+Info:      logic  0.50  6.99 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1_I1_MUX2_LUT5_O.O
+Info:    routing  0.00  6.99 Net rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1_I1 (9,2) -> (9,2)
+Info:                          Sink rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:157.13-157.15
+Info:      logic  0.50  7.49 Source rout_DFFR_Q_33_D_LUT4_F_I3_MUX2_LUT8_O_S0_MUX2_LUT8_S0_O_MUX2_LUT6_O_1.O
+Info:    routing  0.81  8.30 Net rout_DFFR_Q_33_D_LUT4_F_1_I3_LUT2_I1_F_LUT2_I1_F_LUT3_I2_F[0] (9,2) -> (9,3)
+Info:                          Sink rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_MUX2_LUT7_O_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  8.47 Source rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_MUX2_LUT7_O_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  8.47 Net rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_MUX2_LUT7_O_I1 (9,3) -> (9,3)
+Info:                          Sink rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_MUX2_LUT7_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  8.98 Source rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_MUX2_LUT7_O.O
+Info:    routing  0.81  9.78 Net rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3[5] (9,3) -> (8,3)
+Info:                          Sink rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_MUX2_LUT6_S0_O_MUX2_LUT7_I1_O_MUX2_LUT8_I1_O_MUX2_LUT7_O_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  9.96 Source rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_MUX2_LUT6_S0_O_MUX2_LUT7_I1_O_MUX2_LUT8_I1_O_MUX2_LUT7_O_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  9.96 Net rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_MUX2_LUT6_S0_O_MUX2_LUT7_I1_O_MUX2_LUT8_I1_O_MUX2_LUT7_O_I1 (8,3) -> (8,3)
+Info:                          Sink rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_MUX2_LUT6_S0_O_MUX2_LUT7_I1_O_MUX2_LUT8_I1_O_MUX2_LUT7_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  10.46 Source rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_MUX2_LUT6_S0_O_MUX2_LUT7_I1_O_MUX2_LUT8_I1_O_MUX2_LUT7_O.O
+Info:    routing  1.22  11.68 Net rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3[2] (8,3) -> (7,5)
+Info:                          Sink rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  12.50 Source rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.F
+Info:    routing  0.00  12.50 Net rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 (7,5) -> (7,5)
+Info:                          Sink rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O_I1_MUX2_LUT5_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:159.41-159.66
+Info:                               /share/gowin/cells_map.v:151.13-151.15
+Info:      logic  0.50  13.00 Source rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O_I1_MUX2_LUT5_O.O
+Info:    routing  0.00  13.00 Net rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O_I1 (7,5) -> (7,5)
+Info:                          Sink rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:157.13-157.15
+Info:      logic  0.50  13.50 Source rout_DFFR_Q_29_D_LUT4_F_I3_LUT4_F_I3_LUT2_F_I1_LUT2_I1_F_LUT4_I3_F_MUX2_LUT6_O.O
+Info:    routing  0.81  14.30 Net rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3[5] (7,5) -> (7,6)
+Info:                          Sink rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  14.48 Source rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  14.48 Net rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1 (7,6) -> (7,6)
+Info:                          Sink rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  14.98 Source rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0.O
+Info:    routing  1.28  16.27 Net rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O[5] (7,6) -> (5,8)
+Info:                          Sink rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_O_MUX2_LUT7_O_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  16.44 Source rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_O_MUX2_LUT7_O_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  16.44 Net rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_O_MUX2_LUT7_O_I1 (5,8) -> (5,8)
+Info:                          Sink rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_O_MUX2_LUT7_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  16.94 Source rout_DFFR_Q_25_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_O_MUX2_LUT7_O.O
+Info:    routing  0.81  17.75 Net rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2[2] (5,8) -> (5,7)
+Info:                          Sink rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  18.57 Source rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.F
+Info:    routing  0.00  18.57 Net rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 (5,7) -> (5,7)
+Info:                          Sink rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:159.41-159.66
+Info:                               /share/gowin/cells_map.v:151.13-151.15
+Info:      logic  0.50  19.07 Source rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O.O
+Info:    routing  0.00  19.07 Net rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O_I1 (5,7) -> (5,7)
+Info:                          Sink rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:157.13-157.15
+Info:      logic  0.50  19.57 Source rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2_MUX2_LUT6_O.O
+Info:    routing  0.81  20.38 Net rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I2[5] (5,7) -> (4,7)
+Info:                          Sink rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  20.56 Source rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  20.56 Net rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_I1 (4,7) -> (4,7)
+Info:                          Sink rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  21.06 Source rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0.O
+Info:    routing  1.44  22.49 Net rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_O[5] (4,7) -> (1,6)
+Info:                          Sink rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT7_S0_O_MUX2_LUT7_O_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  22.67 Source rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT7_S0_O_MUX2_LUT7_O_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  22.67 Net rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT7_S0_O_MUX2_LUT7_O_I1 (1,6) -> (1,6)
+Info:                          Sink rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT7_S0_O_MUX2_LUT7_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  23.17 Source rout_DFFR_Q_19_D_MUX2_LUT5_O_I0_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT7_S0_O_MUX2_LUT7_O.O
+Info:    routing  0.41  23.58 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2[2] (1,6) -> (1,7)
+Info:                          Sink rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  24.41 Source rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.F
+Info:    routing  0.00  24.41 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 (1,7) -> (1,7)
+Info:                          Sink rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:159.41-159.66
+Info:                               /share/gowin/cells_map.v:151.13-151.15
+Info:      logic  0.50  24.91 Source rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O.O
+Info:    routing  0.00  24.91 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1 (1,7) -> (1,7)
+Info:                          Sink rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:157.13-157.15
+Info:      logic  0.50  25.41 Source rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O.O
+Info:    routing  1.22  26.62 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I2[5] (1,7) -> (2,6)
+Info:                          Sink rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  26.80 Source rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  26.80 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1 (2,6) -> (2,6)
+Info:                          Sink rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  27.30 Source rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0.O
+Info:    routing  1.22  28.52 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O[5] (2,6) -> (1,5)
+Info:                          Sink rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_I1_MUX2_LUT7_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  28.70 Source rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_I1_MUX2_LUT7_O.O
+Info:    routing  0.00  28.70 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_I1 (1,5) -> (1,5)
+Info:                          Sink rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:169.13-169.15
+Info:      logic  0.50  29.20 Source rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0.O
+Info:    routing  0.81  30.00 Net rout_DFFR_Q_13_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_O_MUX2_LUT8_S0_O[3] (1,5) -> (1,4)
+Info:                          Sink rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.I3
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.62  30.63 Source rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.F
+Info:    routing  0.00  30.63 Net rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 (1,4) -> (1,4)
+Info:                          Sink rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:159.41-159.66
+Info:                               /share/gowin/cells_map.v:151.13-151.15
+Info:      logic  0.50  31.13 Source rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1_MUX2_LUT5_O.O
+Info:    routing  0.00  31.13 Net rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O_I1 (1,4) -> (1,4)
+Info:                          Sink rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:157.13-157.15
+Info:      logic  0.50  31.63 Source rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2_MUX2_LUT6_O.O
+Info:    routing  0.81  32.43 Net rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I2[5] (1,4) -> (1,3)
+Info:                          Sink rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  32.61 Source rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  32.61 Net rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0_I1 (1,3) -> (1,3)
+Info:                          Sink rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  33.11 Source rout_DFFR_Q_7_D_MUX2_LUT5_O_I1_LUT4_F_I3_MUX2_LUT7_S0.O
+Info:    routing  1.44  34.55 Net rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0[6] (1,3) -> (2,2)
+Info:                          Sink rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0_LUT2_I1_F_MUX2_LUT5_S0_O_MUX2_LUT6_I1.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  34.73 Source rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0_LUT2_I1_F_MUX2_LUT5_S0_O_MUX2_LUT6_I1.O
+Info:    routing  0.00  34.73 Net rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0_LUT2_I1_F_MUX2_LUT5_S0_O_MUX2_LUT6_I1_O (2,2) -> (2,2)
+Info:                          Sink rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0_LUT2_I1_F_MUX2_LUT5_S0_O_MUX2_LUT6_I1_O_MUX2_LUT7_I1.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  35.23 Source rout_DFFR_Q_3_D_LUT4_F_I3_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_S0_LUT2_I1_F_MUX2_LUT5_S0_O_MUX2_LUT6_I1_O_MUX2_LUT7_I1.O
+Info:    routing  1.37  36.60 Net rout_DFFR_Q_37_D_MUX2_LUT6_O_S0[2] (2,2) -> (3,2)
+Info:                          Sink rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.I2
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.82  37.42 Source rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1_LUT4_F.F
+Info:    routing  0.00  37.42 Net rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1 (3,2) -> (3,2)
+Info:                          Sink rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O_I1_MUX2_LUT5_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:159.41-159.66
+Info:                               /share/gowin/cells_map.v:151.13-151.15
+Info:      logic  0.50  37.92 Source rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O_I1_MUX2_LUT5_O.O
+Info:    routing  0.00  37.92 Net rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O_I1 (3,2) -> (3,2)
+Info:                          Sink rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:157.13-157.15
+Info:      logic  0.50  38.42 Source rout_DFFR_Q_37_D_MUX2_LUT6_O_S0_MUX2_LUT6_O.O
+Info:    routing  1.22  39.64 Net rout_DFFR_Q_37_D_MUX2_LUT6_O_S0[5] (3,2) -> (4,1)
+Info:                          Sink rout_DFFR_Q_RESET_MUX2_LUT7_O_I1_MUX2_LUT6_O.S0
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:130.20-130.21
+Info:      logic  0.18  39.81 Source rout_DFFR_Q_RESET_MUX2_LUT7_O_I1_MUX2_LUT6_O.O
+Info:    routing  0.00  39.81 Net rout_DFFR_Q_RESET_MUX2_LUT7_O_I1 (4,1) -> (4,1)
+Info:                          Sink rout_DFFR_Q_RESET_MUX2_LUT7_O.I1
+Info:                          Defined in:
+Info:                               /share/gowin/cells_map.v:163.13-163.15
+Info:      logic  0.50  40.32 Source rout_DFFR_Q_RESET_MUX2_LUT7_O.O
+Info:    routing  1.28  41.60 Net rout_DFFR_Q_RESET (4,1) -> (6,3)
+Info:                          Sink rout_DFFR_Q_37.RESET
+Info:      setup  0.04  41.64 Source rout_DFFR_Q_37.RESET
+Info: 21.81 ns logic, 19.83 ns routing
+
+ERROR: Max frequency for clock 'clk_IBUF_I_O': 24.01 MHz (FAIL at 27.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ -4606,  -2892) |**** 
+Info: [ -2892,  -1178) |** 
+Info: [ -1178,    536) | 
+Info: [   536,   2250) | 
+Info: [  2250,   3964) | 
+Info: [  3964,   5678) |** 
+Info: [  5678,   7392) | 
+Info: [  7392,   9106) | 
+Info: [  9106,  10820) | 
+Info: [ 10820,  12534) |** 
+Info: [ 12534,  14248) | 
+Info: [ 14248,  15962) | 
+Info: [ 15962,  17676) | 
+Info: [ 17676,  19390) |** 
+Info: [ 19390,  21104) | 
+Info: [ 21104,  22818) | 
+Info: [ 22818,  24532) |**** 
+Info: [ 24532,  26246) | 
+Info: [ 26246,  27960) |** 
+Info: [ 27960,  29674) |** 
+
+0 warnings, 1 error
+
+Info: Program finished normally.

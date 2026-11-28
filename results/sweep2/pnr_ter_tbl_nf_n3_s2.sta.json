@@ -1,0 +1,38 @@
+{
+ "worst": [
+  {
+   "delay_ps": 11777.0,
+   "fmax_mhz": 84.91126772522713,
+   "endpoint": "rout_DFF_Q/D",
+   "startpoint": "rin_DFF_Q_3/Q",
+   "path": [
+    "rin_DFF_Q_3/Q",
+    "dut.g_fa\\[0\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O_I0_LUT2_F/I1",
+    "dut.g_fa\\[0\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O_I0_LUT2_F/F",
+    "dut.g_fa\\[0\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O/I0",
+    "dut.g_fa\\[0\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O/O",
+    "dut.g_fa\\[0\\].u_fa.co_MUX2_LUT6_O_1/I0",
+    "dut.g_fa\\[0\\].u_fa.co_MUX2_LUT6_O_1/O",
+    "dut.g_fa\\[1\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O_I1_LUT4_F/I0",
+    "dut.g_fa\\[1\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O_I1_LUT4_F/F",
+    "dut.g_fa\\[1\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O/I1",
+    "dut.g_fa\\[1\\].u_fa.co_MUX2_LUT6_O_1_I0_MUX2_LUT5_O/O",
+    "dut.g_fa\\[1\\].u_fa.co_MUX2_LUT6_O_1/I0",
+    "dut.g_fa\\[1\\].u_fa.co_MUX2_LUT6_O_1/O",
+    "dut.g_fa\\[2\\].u_fa.co_MUX2_LUT6_O_1_I1_MUX2_LUT5_O_I1_LUT4_F/I0",
+    "dut.g_fa\\[2\\].u_fa.co_MUX2_LUT6_O_1_I1_MUX2_LUT5_O_I1_LUT4_F/F",
+    "dut.g_fa\\[2\\].u_fa.co_MUX2_LUT6_O_1_I1_MUX2_LUT5_O/I1",
+    "dut.g_fa\\[2\\].u_fa.co_MUX2_LUT6_O_1_I1_MUX2_LUT5_O/O",
+    "dut.g_fa\\[2\\].u_fa.co_MUX2_LUT6_O_1/I1",
+    "dut.g_fa\\[2\\].u_fa.co_MUX2_LUT6_O_1/O",
+    "rout_DFF_Q_passthrough_lut\\$/I3",
+    "rout_DFF_Q_passthrough_lut\\$/F",
+    "rout_DFF_Q/D"
+   ]
+  }
+ ],
+ "lut_model_ps": 1098.0,
+ "modeled_luts": 161,
+ "loops": 0,
+ "cells": 418
+}

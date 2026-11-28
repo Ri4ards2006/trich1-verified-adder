@@ -1,0 +1,10 @@
+name,f_req_mhz,f_pll_mhz,idiv,fbdiv,odiv,dut_id,sta_fmax_testclk_mhz,nextpnr_fmax_testclk
+checker_f100,100,100.286,6,25,4,0,107.48,139.30
+trich_single_f12,12,12.000,8,3,48,1,16.48,140.51
+trich_single_f27,27,27.000,0,0,16,1,16.72,133.21
+dual_cc_single_f54,54,54.000,0,1,8,2,65.14,110.44
+dual_cc_single_f100,100,100.286,6,25,4,2,63.03,127.53
+dual_cc_pingpong_f100,100,100.286,6,25,4,2,61.22,100.93
+dual_cc_single_f148,148,148.500,1,10,4,2,59.08,113.03
+noalu_trich_f12,12,12.000,8,3,48,1,39.98,43.29
+noalu_dual_f27,27,27.000,0,0,16,2,55.26,66.75

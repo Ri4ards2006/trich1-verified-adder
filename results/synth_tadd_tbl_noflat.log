@@ -1,0 +1,1280 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+
+-- Running command `read_verilog rtl/tfa_tbl.v rtl/tadd.v; synth_gowin -top tadd -noflatten; tee -q -o results/stat_tadd_tbl_noflat.json stat -json' --
+
+1. Executing Verilog-2005 frontend: rtl/tfa_tbl.v
+Parsing Verilog input from `rtl/tfa_tbl.v' to AST representation.
+Generating RTLIL representation for module `\tfa'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/tadd.v
+Parsing Verilog input from `rtl/tadd.v' to AST representation.
+Generating RTLIL representation for module `\tadd'.
+Generating RTLIL representation for module `\tsub'.
+Successfully finished Verilog frontend.
+
+3. Executing SYNTH_GOWIN pass.
+
+3.1. Executing Verilog-2005 frontend: /share/gowin/cells_sim.v
+Parsing Verilog input from `/share/gowin/cells_sim.v' to AST representation.
+Generating RTLIL representation for module `\LUT1'.
+Generating RTLIL representation for module `\LUT2'.
+Generating RTLIL representation for module `\LUT3'.
+Generating RTLIL representation for module `\LUT4'.
+Generating RTLIL representation for module `\__APICULA_LUT5'.
+Generating RTLIL representation for module `\__APICULA_LUT6'.
+Generating RTLIL representation for module `\__APICULA_LUT7'.
+Generating RTLIL representation for module `\__APICULA_LUT8'.
+Generating RTLIL representation for module `\MUX2'.
+Generating RTLIL representation for module `\MUX2_LUT5'.
+Generating RTLIL representation for module `\MUX2_LUT6'.
+Generating RTLIL representation for module `\MUX2_LUT7'.
+Generating RTLIL representation for module `\MUX2_LUT8'.
+Generating RTLIL representation for module `\DFF'.
+Generating RTLIL representation for module `\DFFE'.
+Generating RTLIL representation for module `\DFFS'.
+Generating RTLIL representation for module `\DFFSE'.
+Generating RTLIL representation for module `\DFFR'.
+Generating RTLIL representation for module `\DFFRE'.
+Generating RTLIL representation for module `\DFFP'.
+Generating RTLIL representation for module `\DFFPE'.
+Generating RTLIL representation for module `\DFFC'.
+Generating RTLIL representation for module `\DFFCE'.
+Generating RTLIL representation for module `\DFFN'.
+Generating RTLIL representation for module `\DFFNE'.
+Generating RTLIL representation for module `\DFFNS'.
+Generating RTLIL representation for module `\DFFNSE'.
+Generating RTLIL representation for module `\DFFNR'.
+Generating RTLIL representation for module `\DFFNRE'.
+Generating RTLIL representation for module `\DFFNP'.
+Generating RTLIL representation for module `\DFFNPE'.
+Generating RTLIL representation for module `\DFFNC'.
+Generating RTLIL representation for module `\DFFNCE'.
+Generating RTLIL representation for module `\DL'.
+Generating RTLIL representation for module `\DLN'.
+Generating RTLIL representation for module `\DLE'.
+Generating RTLIL representation for module `\DLNE'.
+Generating RTLIL representation for module `\DLC'.
+Generating RTLIL representation for module `\DLCE'.
+Generating RTLIL representation for module `\DLNC'.
+Generating RTLIL representation for module `\DLNCE'.
+Generating RTLIL representation for module `\DLP'.
+Generating RTLIL representation for module `\DLPE'.
+Generating RTLIL representation for module `\DLNP'.
+Generating RTLIL representation for module `\DLNPE'.
+Generating RTLIL representation for module `\VCC'.
+Generating RTLIL representation for module `\GND'.
+Generating RTLIL representation for module `\IBUF'.
+Generating RTLIL representation for module `\OBUF'.
+Generating RTLIL representation for module `\TBUF'.
+Generating RTLIL representation for module `\IOBUF'.
+Generating RTLIL representation for module `\ELVDS_OBUF'.
+Generating RTLIL representation for module `\TLVDS_OBUF'.
+Generating RTLIL representation for module `\OSER4'.
+Generating RTLIL representation for module `\OSER4_MEM'.
+Generating RTLIL representation for module `\OSER8'.
+Generating RTLIL representation for module `\OSER10'.
+Generating RTLIL representation for module `\OVIDEO'.
+Generating RTLIL representation for module `\OSER16'.
+Generating RTLIL representation for module `\IDES4'.
+Generating RTLIL representation for module `\IDES4_MEM'.
+Generating RTLIL representation for module `\IDES8'.
+Generating RTLIL representation for module `\IDES10'.
+Generating RTLIL representation for module `\IVIDEO'.
+Generating RTLIL representation for module `\IDES16'.
+Generating RTLIL representation for module `\IDDR'.
+Generating RTLIL representation for module `\IDDRC'.
+Generating RTLIL representation for module `\DQS'.
+Generating RTLIL representation for module `\ODDR'.
+Generating RTLIL representation for module `\ODDRC'.
+Generating RTLIL representation for module `\GSR'.
+Generating RTLIL representation for module `\BANDGAP'.
+Generating RTLIL representation for module `\ALU'.
+Generating RTLIL representation for module `\RAM16S1'.
+Generating RTLIL representation for module `\RAM16S2'.
+Generating RTLIL representation for module `\RAM16S4'.
+Generating RTLIL representation for module `\RAM16SDP1'.
+Generating RTLIL representation for module `\RAM16SDP2'.
+Generating RTLIL representation for module `\RAM16SDP4'.
+Generating RTLIL representation for module `\SP'.
+Generating RTLIL representation for module `\SPX9'.
+Generating RTLIL representation for module `\SDP'.
+Generating RTLIL representation for module `\SDPX9'.
+Generating RTLIL representation for module `\DP'.
+Generating RTLIL representation for module `\DPX9'.
+Generating RTLIL representation for module `\rPLL'.
+Generating RTLIL representation for module `\PLLVR'.
+Generating RTLIL representation for module `\OSC'.
+Generating RTLIL representation for module `\OSCZ'.
+Generating RTLIL representation for module `\OSCF'.
+Generating RTLIL representation for module `\OSCH'.
+Generating RTLIL representation for module `\OSCW'.
+Generating RTLIL representation for module `\OSCO'.
+Generating RTLIL representation for module `\EMCU'.
+Successfully finished Verilog frontend.
+
+3.2. Executing Verilog-2005 frontend: /share/gowin/cells_xtra_gw1n.v
+Parsing Verilog input from `/share/gowin/cells_xtra_gw1n.v' to AST representation.
+Generating RTLIL representation for module `\LUT5'.
+Generating RTLIL representation for module `\LUT6'.
+Generating RTLIL representation for module `\LUT7'.
+Generating RTLIL representation for module `\LUT8'.
+Generating RTLIL representation for module `\INV'.
+Generating RTLIL representation for module `\IODELAY'.
+Generating RTLIL representation for module `\IEM'.
+Generating RTLIL representation for module `\ROM16'.
+Generating RTLIL representation for module `\ROM'.
+Generating RTLIL representation for module `\ROMX9'.
+Generating RTLIL representation for module `\pROM'.
+Generating RTLIL representation for module `\pROMX9'.
+Generating RTLIL representation for module `\SDPB'.
+Generating RTLIL representation for module `\SDPX9B'.
+Generating RTLIL representation for module `\DPB'.
+Generating RTLIL representation for module `\DPX9B'.
+Generating RTLIL representation for module `\PADD18'.
+Generating RTLIL representation for module `\PADD9'.
+Generating RTLIL representation for module `\MULT9X9'.
+Generating RTLIL representation for module `\MULT18X18'.
+Generating RTLIL representation for module `\MULT36X36'.
+Generating RTLIL representation for module `\MULTALU36X18'.
+Generating RTLIL representation for module `\MULTADDALU18X18'.
+Generating RTLIL representation for module `\MULTALU18X18'.
+Generating RTLIL representation for module `\ALU54D'.
+Generating RTLIL representation for module `\BUFG'.
+Generating RTLIL representation for module `\BUFS'.
+Generating RTLIL representation for module `\PLL'.
+Generating RTLIL representation for module `\TLVDS_IBUF'.
+Generating RTLIL representation for module `\TLVDS_TBUF'.
+Generating RTLIL representation for module `\TLVDS_IOBUF'.
+Generating RTLIL representation for module `\ELVDS_IBUF'.
+Generating RTLIL representation for module `\ELVDS_TBUF'.
+Generating RTLIL representation for module `\ELVDS_IOBUF'.
+Generating RTLIL representation for module `\MIPI_IBUF'.
+Generating RTLIL representation for module `\MIPI_IBUF_HS'.
+Generating RTLIL representation for module `\MIPI_IBUF_LP'.
+Generating RTLIL representation for module `\MIPI_OBUF'.
+Generating RTLIL representation for module `\MIPI_OBUF_A'.
+Generating RTLIL representation for module `\ELVDS_IBUF_MIPI'.
+Generating RTLIL representation for module `\I3C_IOBUF'.
+Generating RTLIL representation for module `\CLKDIV'.
+Generating RTLIL representation for module `\DHCEN'.
+Generating RTLIL representation for module `\DLLDLY'.
+Generating RTLIL representation for module `\FLASH96K'.
+Generating RTLIL representation for module `\FLASH256K'.
+Generating RTLIL representation for module `\FLASH608K'.
+Generating RTLIL representation for module `\DCS'.
+Generating RTLIL representation for module `\DQCE'.
+Generating RTLIL representation for module `\CLKDIV2'.
+Generating RTLIL representation for module `\DHCENC'.
+Generating RTLIL representation for module `\FLASH64K'.
+Generating RTLIL representation for module `\FLASH64KZ'.
+Successfully finished Verilog frontend.
+
+3.3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.3.1. Analyzing design hierarchy..
+Top module:  \tadd
+Used module:     \tfa
+
+3.3.2. Analyzing design hierarchy..
+Top module:  \tadd
+Used module:     \tfa
+Removing unused module `\tsub'.
+Removed 1 unused modules.
+
+3.4. Executing PROC pass (convert processes to netlists).
+
+3.4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $rtl/tfa_tbl.v:11$proc$1 in module tfa.
+Removed a total of 0 dead cases.
+
+3.4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 2 assignments to connections.
+
+3.4.4. Executing PROC_INIT pass (extract init attributes).
+
+3.4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+
+3.4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tfa.$rtl/tfa_tbl.v:11$proc$1'.
+     1/1: { $1\s[1:0] $1\co[1:0] }
+
+3.4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\tfa.\s' from process `\tfa.$rtl/tfa_tbl.v:11$proc$1'.
+No latch inferred for signal `\tfa.\co' from process `\tfa.$rtl/tfa_tbl.v:11$proc$1'.
+
+3.4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+3.4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `\tfa.$rtl/tfa_tbl.v:11$proc$1'.
+Removing empty process `tfa.$rtl/tfa_tbl.v:11$proc$1'.
+Cleaned up 1 empty switch.
+
+3.4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.5. Executing TRIBUF pass.
+
+3.6. Executing DEMINOUT pass (demote inout ports to input or output).
+
+3.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.8. Executing CHECK pass (checking for obvious problems).
+Checking module tadd...
+Checking module tfa...
+Found and reported 0 problems.
+
+3.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+3.10. Executing OPT pass (performing simple optimizations).
+
+3.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 2 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tadd..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \tfa..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tadd.
+  Optimizing cells in module \tfa.
+Performed a total of 0 changes.
+
+3.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 2 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.10.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.11. Executing FSM pass (extract and optimize FSM).
+
+3.11.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.11.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.11.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.11.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.11.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.11.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.11.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.12. Executing OPT pass (performing simple optimizations).
+
+3.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 2 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.12.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tadd..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \tfa..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.12.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tadd.
+  Optimizing cells in module \tfa.
+Performed a total of 0 changes.
+
+3.12.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 2 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.12.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.12.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.12.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.12.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.13. Executing WREDUCE pass (reducing word size of cells).
+Removed top 26 address bits (of 32) from memory init port tfa.$auto$mem.cc:349:emit$343 ($auto$proc_rom.cc:155:do_switch$341).
+
+3.14. Executing PEEPOPT pass (run peephole optimizers).
+
+3.15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.16. Executing SHARE pass (SAT-based resource sharing).
+
+3.17. Executing TECHMAP pass (map to technology primitives).
+
+3.17.1. Executing Verilog-2005 frontend: /share/mul2dsp.v
+Parsing Verilog input from `/share/mul2dsp.v' to AST representation.
+Generating RTLIL representation for module `\_80_mul'.
+Generating RTLIL representation for module `\_90_soft_mul'.
+Successfully finished Verilog frontend.
+
+3.17.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+3.18. Executing TECHMAP pass (map to technology primitives).
+
+3.18.1. Executing Verilog-2005 frontend: /share/mul2dsp.v
+Parsing Verilog input from `/share/mul2dsp.v' to AST representation.
+Generating RTLIL representation for module `\_80_mul'.
+Generating RTLIL representation for module `\_90_soft_mul'.
+Successfully finished Verilog frontend.
+
+3.18.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+3.19. Executing TECHMAP pass (map to technology primitives).
+
+3.19.1. Executing Verilog-2005 frontend: /share/mul2dsp.v
+Parsing Verilog input from `/share/mul2dsp.v' to AST representation.
+Generating RTLIL representation for module `\_80_mul'.
+Generating RTLIL representation for module `\_90_soft_mul'.
+Successfully finished Verilog frontend.
+
+3.19.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+3.20. Executing TECHMAP pass (map to technology primitives).
+
+3.20.1. Executing Verilog-2005 frontend: /share/mul2dsp.v
+Parsing Verilog input from `/share/mul2dsp.v' to AST representation.
+Generating RTLIL representation for module `\_80_mul'.
+Generating RTLIL representation for module `\_90_soft_mul'.
+Successfully finished Verilog frontend.
+
+3.20.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+3.21. Executing TECHMAP pass (map to technology primitives).
+
+3.21.1. Executing Verilog-2005 frontend: /share/gowin/dsp_map.v
+Parsing Verilog input from `/share/gowin/dsp_map.v' to AST representation.
+Generating RTLIL representation for module `$__MUL9X9'.
+Generating RTLIL representation for module `$__MUL18X18'.
+Generating RTLIL representation for module `$__MUL36X36'.
+Successfully finished Verilog frontend.
+
+3.21.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~5 debug messages>
+
+3.22. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module tadd:
+  created 0 $alu and 0 $macc cells.
+Extracting $alu and $macc cells in module tfa:
+  created 0 $alu and 0 $macc cells.
+
+3.23. Executing OPT pass (performing simple optimizations).
+
+3.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 2 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.23.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tadd..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \tfa..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.23.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tadd.
+  Optimizing cells in module \tfa.
+Performed a total of 0 changes.
+
+3.23.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 2 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.23.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.23.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.23.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.23.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.24. Executing MEMORY pass.
+
+3.24.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.24.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.24.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.24.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.24.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `$auto$proc_rom.cc:155:do_switch$341'[0] in module `\tfa':
+    no output FF found.
+Checking read port address `$auto$proc_rom.cc:155:do_switch$341'[0] in module `\tfa':
+    no address FF found.
+
+3.24.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.24.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.24.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.24.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.24.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.25. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.26. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+using FF mapping for memory tfa.$auto$proc_rom.cc:155:do_switch$341
+<suppressed ~24 debug messages>
+
+3.27. Executing TECHMAP pass (map to technology primitives).
+
+3.27.1. Executing Verilog-2005 frontend: /share/gowin/lutrams_map.v
+Parsing Verilog input from `/share/gowin/lutrams_map.v' to AST representation.
+Generating RTLIL representation for module `$__GOWIN_LUTRAM_'.
+Successfully finished Verilog frontend.
+
+3.27.2. Executing Verilog-2005 frontend: /share/gowin/brams_map.v
+Parsing Verilog input from `/share/gowin/brams_map.v' to AST representation.
+Generating RTLIL representation for module `$__GOWIN_SP_'.
+Generating RTLIL representation for module `$__GOWIN_DP_'.
+Generating RTLIL representation for module `$__GOWIN_SDP_'.
+Successfully finished Verilog frontend.
+
+3.27.3. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~6 debug messages>
+
+3.28. Executing OPT pass (performing simple optimizations).
+
+3.28.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.28.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 1 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.28.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.28.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.28.5. Finished fast OPT passes.
+
+3.29. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory $auto$proc_rom.cc:155:do_switch$341 in module \tfa:
+  created 64 $dff cells and 0 static cells of width 4.
+  read interface: 0 $dff and 63 $mux cells.
+  write interface: 0 write mux blocks.
+
+3.30. Executing OPT pass (performing simple optimizations).
+
+3.30.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+<suppressed ~24 debug messages>
+
+3.30.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 39 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.30.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tadd..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \tfa..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~40 debug messages>
+
+3.30.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tadd.
+  Optimizing cells in module \tfa.
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][11]$473:
+      Old ports: A=4'0100, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$b$409
+      New ports: A=2'10, B=2'x, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$b$409 [2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$b$409 [0] }
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$b$409 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$b$409 [1] } = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$b$409 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$b$409 [0] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][5]$455:
+      Old ports: A=4'0110, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400
+      New ports: A=2'10, B=2'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400 [1:0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400 [3:2] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400 [1] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][4]$452:
+      Old ports: A=4'1000, B=4'0000, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$a$399
+      New ports: A=1'1, B=1'0, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$a$399 [3]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$a$399 [2:0] = 3'000
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][3]$449:
+      Old ports: A=4'0000, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397
+      New ports: A=1'0, B=1'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [3:1] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [0] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][2]$446:
+      Old ports: A=4'0100, B=4'1001, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396
+      New ports: A=2'10, B=2'01, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396 [2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396 [0] }
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396 [1] } = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][1]$443:
+      Old ports: A=4'1000, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394
+      New ports: A=2'10, B=2'x, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [2:1] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [0] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][0]$440:
+      Old ports: A=4'0000, B=4'0100, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$a$393
+      New ports: A=1'0, B=1'1, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$a$393 [2]
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$a$393 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$a$393 [1:0] } = 3'000
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][9]$467:
+      Old ports: A=4'0000, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406
+      New ports: A=1'0, B=1'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [3:1] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [0] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][12]$476:
+      Old ports: A=4'0000, B=4'0100, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$a$411
+      New ports: A=1'0, B=1'1, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$a$411 [2]
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$a$411 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$a$411 [1:0] } = 3'000
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][16]$488:
+      Old ports: A=4'1000, B=4'0000, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$a$417
+      New ports: A=1'1, B=1'0, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$a$417 [3]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$a$417 [2:0] = 3'000
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][19]$497:
+      Old ports: A=4'1000, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421
+      New ports: A=2'10, B=2'x, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [2:1] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [0] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][21]$503:
+      Old ports: A=4'0010, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$b$424
+      New ports: A=2'10, B=2'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$b$424 [1:0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$b$424 [3:2] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$b$424 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$b$424 [0] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][20]$500:
+      Old ports: A=4'0110, B=4'1000, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$a$423
+      New ports: A=2'01, B=2'10, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$a$423 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$a$423 [1] }
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$a$423 [2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$a$423 [0] } = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][10]$a$423 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][17]$491:
+      Old ports: A=4'0110, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418
+      New ports: A=2'10, B=2'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418 [1:0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418 [3:2] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418 [1] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][8]$464:
+      Old ports: A=4'0100, B=4'1001, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405
+      New ports: A=2'10, B=2'01, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405 [2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405 [0] }
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405 [1] } = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405 [0] 1'0 }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][18]$494:
+      Old ports: A=4'0000, B=4'0100, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$a$420
+      New ports: A=1'0, B=1'1, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$a$420 [2]
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$a$420 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$a$420 [1:0] } = 3'000
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][13]$479:
+      Old ports: A=4'1000, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412
+      New ports: A=2'10, B=2'x, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [2:1] = { $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [0] }
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][5][10]$470:
+      Old ports: A=4'1001, B=4'0001, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$a$408
+      New ports: A=1'1, B=1'0, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$a$408 [3]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][5]$a$408 [2:0] = 3'001
+  Optimizing cells in module \tfa.
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$419:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$a$420, B=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$b$382
+      New ports: A={ 1'0 $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$a$420 [2] 1'0 }, B={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][9]$b$421 [0] }, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$b$382 [3:2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$b$382 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$b$382 [1] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$b$382 [0]
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$416:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$a$417, B=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$a$381
+      New ports: A={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$a$417 [3] 2'00 }, B={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][8]$b$418 [1:0] }, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$a$381 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$a$381 [1:0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$a$381 [2] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][4]$a$381 [1]
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$410:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$a$411, B=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378
+      New ports: A={ 1'0 $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$a$411 [2] 1'0 }, B={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][6]$b$412 [0] }, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378 [3:2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378 [1] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378 [0]
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$404:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405, B=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][2]$a$375
+      New ports: A={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405 [2] 1'0 $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$a$405 [0] }, B={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][4]$b$406 [0] }, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][2]$a$375 [2:0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][2]$a$375 [3] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][2]$a$375 [0]
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$398:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$a$399, B=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372
+      New ports: A={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$a$399 [3] 2'00 }, B={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][2]$b$400 [1:0] }, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372 [1:0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372 [2] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372 [1]
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$395:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396, B=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$b$370
+      New ports: A={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396 [2] 1'0 $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$a$396 [0] }, B={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][1]$b$397 [0] }, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$b$370 [2:0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$b$370 [3] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$b$370 [0]
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$392:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$a$393, B=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$a$369
+      New ports: A={ 1'0 $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$a$393 [2] 1'0 }, B={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [0] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][4][0]$b$394 [0] }, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$a$369 [3:2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$a$369 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$a$369 [1] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][0]$a$369 [0]
+  Optimizing cells in module \tfa.
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$377:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][1]$b$361
+      New ports: A={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378 [3:2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][3]$a$378 [0] }, B=3'x, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][1]$b$361 [3:2] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][1]$b$361 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][1]$b$361 [1] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][1]$b$361 [0]
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$371:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372, B=4'x, Y=$memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][0]$b$358
+      New ports: A={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][3][1]$a$372 [1:0] }, B=3'x, Y={ $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][0]$b$358 [3] $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][0]$b$358 [1:0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][0]$b$358 [2] = $memory$auto$proc_rom.cc:155:do_switch$341$rdmux[0][2][0]$b$358 [1]
+  Optimizing cells in module \tfa.
+Performed a total of 27 changes.
+
+3.30.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 39 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Computing hashes of 27 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Computing hashes of 23 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+<suppressed ~48 debug messages>
+Removed a total of 16 cells.
+
+3.30.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.30.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+Removed 0 unused cells and 104 unused wires.
+<suppressed ~1 debug messages>
+
+3.30.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.30.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.30.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tadd..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Running muxtree optimizer on module \tfa..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~56 debug messages>
+
+3.30.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tadd.
+  Optimizing cells in module \tfa.
+Performed a total of 0 changes.
+
+3.30.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 23 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Removed a total of 0 cells.
+
+3.30.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.30.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+
+3.30.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+
+3.30.16. Finished fast OPT passes. (There is nothing left to do.)
+
+3.31. Executing TECHMAP pass (map to technology primitives).
+
+3.31.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.31.2. Executing Verilog-2005 frontend: /share/gowin/arith_map.v
+Parsing Verilog input from `/share/gowin/arith_map.v' to AST representation.
+Generating RTLIL representation for module `\_80_gw1n_alu'.
+Successfully finished Verilog frontend.
+
+3.31.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+No more expansions possible.
+<suppressed ~100 debug messages>
+
+3.32. Executing OPT pass (performing simple optimizations).
+
+3.32.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+<suppressed ~3 debug messages>
+
+3.32.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tadd'.
+Computing hashes of 9 cells of `\tadd'.
+Finding duplicate cells in `\tadd'.
+Finding identical cells in module `\tfa'.
+Computing hashes of 69 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Computing hashes of 59 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Computing hashes of 51 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Computing hashes of 45 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+Computing hashes of 41 cells of `\tfa'.
+Finding duplicate cells in `\tfa'.
+<suppressed ~84 debug messages>
+Removed a total of 28 cells.
+
+3.32.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.32.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+3.32.5. Finished fast OPT passes.
+
+3.33. Executing IOPADMAP pass (mapping inputs/outputs to IO-PAD cells).
+Mapping port tadd.co using OBUF.
+Mapping port tadd.s using OBUF.
+Mapping port tadd.ci using IBUF.
+Mapping port tadd.b using IBUF.
+Mapping port tadd.a using IBUF.
+
+3.34. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tadd..
+Finding unused cells or wires in module \tfa..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+3.35. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+
+3.36. Executing TECHMAP pass (map to technology primitives).
+
+3.36.1. Executing Verilog-2005 frontend: /share/gowin/cells_map.v
+Parsing Verilog input from `/share/gowin/cells_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFFE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFE_NP0P_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$lut'.
+Successfully finished Verilog frontend.
+
+3.36.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~23 debug messages>
+
+3.37. Executing TECHMAP pass (map to technology primitives).
+
+3.37.1. Executing Verilog-2005 frontend: /share/gowin/cells_latch.v
+Parsing Verilog input from `/share/gowin/cells_latch.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Generating RTLIL representation for module `$_DLATCH_PP0_'.
+Generating RTLIL representation for module `$_DLATCH_NP0_'.
+Generating RTLIL representation for module `$_DLATCH_PP1_'.
+Generating RTLIL representation for module `$_DLATCH_NP1_'.
+Successfully finished Verilog frontend.
+
+3.37.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~8 debug messages>
+
+3.38. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tadd.
+Optimizing module tfa.
+<suppressed ~15 debug messages>
+
+3.39. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+3.40. Executing SORT pass.
+
+3.41. Executing Verilog-2005 frontend: /share/abc9_model.v
+Parsing Verilog input from `/share/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+3.42. Executing ABC9 pass.
+
+3.42.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.3. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module tadd.
+Found 0 SCCs in module tfa.
+Found 0 SCCs.
+
+3.42.4. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.5. Executing TECHMAP pass (map to technology primitives).
+
+3.42.5.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+3.42.5.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~231 debug messages>
+
+3.42.6. Executing OPT pass (performing simple optimizations).
+
+3.42.6.1. Executing OPT_EXPR pass (perform const folding).
+
+3.42.6.2. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+3.42.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Removed 0 multiplexer ports.
+
+3.42.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+Performed a total of 0 changes.
+
+3.42.6.5. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+3.42.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.42.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+
+3.42.6.8. Executing OPT_EXPR pass (perform const folding).
+
+3.42.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+3.42.7. Executing TECHMAP pass (map to technology primitives).
+
+3.42.7.1. Executing Verilog-2005 frontend: /share/abc9_map.v
+Parsing Verilog input from `/share/abc9_map.v' to AST representation.
+Lexer warning: The SystemVerilog keyword `bit' (at /share/abc9_map.v:35) is not recognized unless read_verilog is called with -sv!
+Generating RTLIL representation for module `$__ABC9_BARRIER_MAP'.
+Successfully finished Verilog frontend.
+
+3.42.7.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+3.42.8. Executing Verilog-2005 frontend: /share/abc9_model.v
+Parsing Verilog input from `/share/abc9_model.v' to AST representation.
+Replacing existing blackbox module `$__ABC9_DELAY' at /share/abc9_model.v:2.1-7.10.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Replacing existing blackbox module `$__ABC9_BARRIER' at /share/abc9_model.v:10.1-14.10.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Replacing existing blackbox module `$__ABC9_SCC_BREAKER' at /share/abc9_model.v:16.1-18.10.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Replacing existing module `$__DFF_N__$abc9_flop' at /share/abc9_model.v:21.1-27.10.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Replacing existing module `$__DFF_P__$abc9_flop' at /share/abc9_model.v:30.1-36.10.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+3.42.9. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.10. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.11. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+3.42.12. Executing AIGMAP pass (map logic to AIG).
+Module tadd: replaced 0 cells with 0 new cells, skipped 67 cells.
+  not replaced 3 cell types:
+      38 IBUF
+       9 tfa
+      20 OBUF
+Module tfa: replaced 24 cells with 168 new cells, skipped 2 cells.
+  replaced 1 cell types:
+      24 $_MUX_
+  not replaced 1 cell types:
+       2 $_NOT_
+
+3.42.12.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.12.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.12.3. Executing XAIGER2 backend.
+<suppressed ~77 debug messages>
+Extracted 133 AND gates and 0 wires from module `tadd' to a netlist network with 132 inputs and 132 outputs.
+
+3.42.12.4. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+3.42.12.5. Executing ABC9.
+Running ABC command: "/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+
+3.42.12.6. Executing AIGER frontend.
+<suppressed ~10 debug messages>
+Removed 0 unused cells and 132 unused wires.
+
+3.42.12.7. Executing ABC_OPS_REINTEGRATE pass (reintegrate ABC mapped design into module).
+ABC RESULTS:           input signals:       69
+ABC RESULTS:          output signals:        2
+<suppressed ~264 debug messages>
+Removing temp directory.
+
+3.42.12.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.12.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+3.42.12.3. Executing XAIGER2 backend.
+<suppressed ~10 debug messages>
+Extracted 60 AND gates and 0 wires from module `tfa' to a netlist network with 6 inputs and 4 outputs.
+
+3.42.12.4. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+3.42.12.5. Executing ABC9.
+Running ABC command: "/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+
+3.42.12.6. Executing AIGER frontend.
+<suppressed ~10 debug messages>
+Removed 122 unused cells and 132 unused wires.
+
+3.42.12.7. Executing ABC_OPS_REINTEGRATE pass (reintegrate ABC mapped design into module).
+ABC RESULTS:              $lut cells:        4
+ABC RESULTS:           input signals:        3
+ABC RESULTS:          output signals:        2
+<suppressed ~10 debug messages>
+Removing temp directory.
+
+3.42.13. Executing TECHMAP pass (map to technology primitives).
+
+3.42.13.1. Executing Verilog-2005 frontend: /share/abc9_unmap.v
+Parsing Verilog input from `/share/abc9_unmap.v' to AST representation.
+Generating RTLIL representation for module `$__DFF_x__$abc9_flop'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Successfully finished Verilog frontend.
+
+3.42.13.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~6 debug messages>
+Removed 2 unused cells and 318 unused wires.
+
+3.43. Executing TECHMAP pass (map to technology primitives).
+
+3.43.1. Executing Verilog-2005 frontend: /share/gowin/cells_map.v
+Parsing Verilog input from `/share/gowin/cells_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFFE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFE_NP0P_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$lut'.
+Successfully finished Verilog frontend.
+
+3.43.2. Continuing TECHMAP pass.
+Using template $paramod$e408f0d02ca0cec7218e46046b8bb456ac2c59e0$lut for cells of type $lut.
+Using template $paramod$503a1779c88c35c2b0dcfd87d7a011345f6aa16a$lut for cells of type $lut.
+Using template $paramod$4f08d1cd19ca29f55cb9bf5184d735fbc46d9672$lut for cells of type $lut.
+Using template $paramod$fb89b07e88add85625a2a3d1b5b3326ba77c1eed$lut for cells of type $lut.
+Using template $paramod$2b4e927dd91574a662b9f3d20407ca9f9ddc140e$lut for cells of type $lut.
+Using template $paramod$fab2bfc5d407bfaa0ca609816c0436265e207b67$lut for cells of type $lut.
+Using template $paramod$1209ae52c7fde916ac4da22cd692c339f391ac7e$lut for cells of type $lut.
+Using template $paramod$98cd65263809e216ca566b7e740d55732108be1b$lut for cells of type $lut.
+Using template $paramod$9f74a5560a5034fb72f2e7d5628237db553d7d40$lut for cells of type $lut.
+Using template $paramod$ef7e30b092387b405bb66fad99538307fbdf4f6d$lut for cells of type $lut.
+Using template $paramod$4392badd5a6a6b772cc507483b551f438661755c$lut for cells of type $lut.
+Using template $paramod$3689792638f2fa612fc84d33f5a0069ff013ae0a$lut for cells of type $lut.
+Using template $paramod$9664483609d9e726df9697364de1aad825ad3979$lut for cells of type $lut.
+Using template $paramod$6dc819338504e109c8a7aeb7e29aff7190523515$lut for cells of type $lut.
+Using template $paramod$8f06d07a127ff875b1d9e8832a30e7d85de2e681$lut for cells of type $lut.
+Using template $paramod$e00e0e18a239bebe388e7000b514d215640241c8$lut for cells of type $lut.
+Using template $paramod$ad4713b363bceddf24d3cbfecb8eff691677860d$lut for cells of type $lut.
+Using template $paramod$8eef891bd6fce2ef3b1c0794ab347edb29002a2a$lut for cells of type $lut.
+Using template $paramod$c60c3d7f943bead17ed88ec98391ae2ec17a64cc$lut for cells of type $lut.
+Using template $paramod$9751ef680e635f957c1d25bfedb47fac98438bc8$lut for cells of type $lut.
+No more expansions possible.
+<suppressed ~271 debug messages>
+
+3.44. Executing OPT_LUT_INS pass (discard unused LUT inputs).
+Optimizing LUTs in tadd.
+Optimizing LUTs in tfa.
+  Optimizing lut $abc$3837$lut$aiger$o1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 2)
+  Optimizing lut $abc$3837$lut$aiger$o1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0 (4 -> 0)
+  Optimizing lut $abc$3837$lut$aiger$o0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+  Optimizing lut $abc$3837$lut$aiger$o0.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut0.genblk1.genblk1.genblk1.genblk1.genblk1.lut1 (4 -> 0)
+
+3.45. Executing HILOMAP pass (mapping to constant drivers).
+Removed 0 unused cells and 56 unused wires.
+
+3.46. Executing AUTONAME pass.
+Renamed 112 objects in module tadd.
+Renamed 54 objects in module tfa.
+<suppressed ~166 debug messages>
+
+3.47. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `tadd'. Setting top module to tadd.
+
+3.47.1. Analyzing design hierarchy..
+Top module:  \tadd
+Used module:     \tfa
+
+3.47.2. Analyzing design hierarchy..
+Top module:  \tadd
+Used module:     \tfa
+Removed 0 unused modules.
+
+3.48. Printing statistics.
+
+=== tadd ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       60 wires
+      132 wire bits
+       60 public wires
+      132 public wire bits
+        5 ports
+       58 port bits
+       58 cells
+       38   IBUF
+       20   OBUF
+        9 submodules
+        9   tfa
+
+=== tfa ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+       35 wire bits
+       30 public wires
+       35 public wire bits
+        5 ports
+       10 port bits
+       29 cells
+        1   GND
+        3   LUT1
+        1   LUT2
+       12   LUT4
+        8   MUX2_LUT5
+        4   MUX2_LUT6
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+      319 tadd
+       29 tfa
+
+        +----------Count including submodules.
+        | 
+      330 wires
+      447 wire bits
+      330 public wires
+      447 public wire bits
+       50 ports
+      148 port bits
+        - memories
+        - memory bits
+        - processes
+      319 cells
+        9   GND
+       38   IBUF
+       27   LUT1
+        9   LUT2
+      108   LUT4
+       72   MUX2_LUT5
+       36   MUX2_LUT6
+       20   OBUF
+        9 submodules
+        9   tfa
+
+3.49. Executing CHECK pass (checking for obvious problems).
+Checking module tadd...
+Checking module tfa...
+Found and reported 0 problems.
+End of script. Logfile hash: 78d6ae5ea8, time: 0.42s, user: 0.43s, system: 0.00s
+Yosys 0.71 (git sha1 b4c586fd3, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+Time spent: 35% 26x read_verilog (0 sec), 16% 2x abc9_exe (0 sec), ...

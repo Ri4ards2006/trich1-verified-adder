@@ -1,0 +1,6 @@
+name = "TernaryProof"
+version = "0.3.0"
+defaultTargets = ["TernaryProof"]
+
+[[lean_lib]]
+name = "TernaryProof"

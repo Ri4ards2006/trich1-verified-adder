@@ -1,0 +1,2 @@
+[cycle 1162430292] TB d=2 m=0 f=006978 r=0000 v=4546B3DB e=00000000 i=FFFFFFFF s=1 n=9 ##
+simulated 1162430292 cycles in 229.1 s (5.1 Mcyc/s), leds=0x30

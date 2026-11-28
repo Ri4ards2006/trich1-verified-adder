@@ -1,0 +1,15 @@
+[options]
+mode bmc
+depth 1
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal tadd_2cc.v  tadd_witness.sv
+chparam -set N 9 tadd_witness
+prep -top tadd_witness
+
+[files]
+../rtl/tadd_2cc.v
+tadd_witness.sv

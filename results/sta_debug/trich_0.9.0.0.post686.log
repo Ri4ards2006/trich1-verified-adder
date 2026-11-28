@@ -1,0 +1,298 @@
+Preparing to run yowasp-nextpnr-himbaechel-gowin. This might take a while...
+Info: Using uarch 'gowin' for device 'GW1NR-LV9QN88PC6/I5'
+
+Info: Cell O_psram_ck[0] not found
+Info: Cell O_psram_ck[1] not found
+Info: Cell O_psram_ck_n[0] not found
+Info: Cell O_psram_ck_n[1] not found
+Info: Cell O_psram_cs_n[0] not found
+Info: Cell O_psram_cs_n[1] not found
+Info: Cell O_psram_reset_n[0] not found
+Info: Cell O_psram_reset_n[1] not found
+Info: Cell IO_psram_dq[0] not found
+Info: Cell IO_psram_dq[1] not found
+Info: Cell IO_psram_dq[2] not found
+Info: Cell IO_psram_dq[3] not found
+Info: Cell IO_psram_dq[4] not found
+Info: Cell IO_psram_dq[5] not found
+Info: Cell IO_psram_dq[6] not found
+Info: Cell IO_psram_dq[7] not found
+Info: Cell IO_psram_dq[8] not found
+Info: Cell IO_psram_dq[9] not found
+Info: Cell IO_psram_dq[10] not found
+Info: Cell IO_psram_dq[11] not found
+Info: Cell IO_psram_dq[12] not found
+Info: Cell IO_psram_dq[13] not found
+Info: Cell IO_psram_dq[14] not found
+Info: Cell IO_psram_dq[15] not found
+Info: Cell IO_psram_rwds[0] not found
+Info: Cell IO_psram_rwds[1] not found
+Info: Reading constraints...
+Info: Create constant nets...
+Info: Modify LUTs...
+Info: Pack IOBs...
+Info: Pack I3C IOs...
+Info: Pack MIPI IOs...
+Info: Pack diff IOBs...
+Info: Pack FFs into IO cells...
+Info: Pack IODELAY...
+Info: Pack Input Edge Monitors...
+Info: Pack IO logic...
+Info: Pack DESER16 logic...
+Info: Pack GSR...
+Info: Pack HCLK cells...
+Info: Pack DLLDLYs...
+Info: Pack wide LUTs...
+Info: Packed MUX2_LUT8:0, MUX2_LU7:0, MUX2_LUT6:6, MUX2_LUT5:18
+Info: Pack ALUs...
+Info: Pack SSRAMs...
+Info: Constrained 40 LUTFF pairs.
+Info: Pack PLL...
+Info: Pack BSRAMs...
+Info: Pack DSP...
+Info: Pack INV...
+Info: Pack buffered nets...
+Info: Pack EMCU and UserFlash cells...
+Info: Pack UserFlash cells...
+Info: Pack DQCE cells...
+Info: Pack DCS cells...
+Info: Checksum: 0xa44ce150
+
+Info: Device utilisation:
+Info: 	                 VCC:       1/      1   100%
+Info: 	                 IOB:       2/    274     0%
+Info: 	                LUT4:     154/   8640     1%
+Info: 	              OSER16:       0/     80     0%
+Info: 	              IDES16:       0/     80     0%
+Info: 	            IOLOGICI:       0/    276     0%
+Info: 	            IOLOGICO:       0/    276     0%
+Info: 	           MUX2_LUT5:      30/   4320     0%
+Info: 	           MUX2_LUT6:       6/   2160     0%
+Info: 	           MUX2_LUT7:       0/   1080     0%
+Info: 	           MUX2_LUT8:       0/   1080     0%
+Info: 	                 ALU:      36/   6480     0%
+Info: 	                 GND:       1/      1   100%
+Info: 	                 DFF:     185/   6480     2%
+Info: 	           RAM16SDP4:       0/    270     0%
+Info: 	               BSRAM:       0/     26     0%
+Info: 	              ALU54D:       0/     10     0%
+Info: 	     MULTADDALU18X18:       0/     10     0%
+Info: 	        MULTALU18X18:       0/     10     0%
+Info: 	        MULTALU36X18:       0/     10     0%
+Info: 	           MULT36X36:       0/      5     0%
+Info: 	           MULT18X18:       0/     20     0%
+Info: 	             MULT9X9:       0/     40     0%
+Info: 	              PADD18:       0/     20     0%
+Info: 	               PADD9:       0/     40     0%
+Info: 	                 GSR:       1/      1   100%
+Info: 	                 OSC:       0/      1     0%
+Info: 	                rPLL:       0/      2     0%
+Info: 	           FLASH608K:       0/      1     0%
+Info: 	                BUFG:       0/     22     0%
+Info: 	                DQCE:       0/     24     0%
+Info: 	                 DCS:       0/      8     0%
+Info: 	               DHCEN:       0/     24     0%
+Info: 	              CLKDIV:       0/      8     0%
+Info: 	             CLKDIV2:       0/     16     0%
+Info: 	           MIPI_IBUF:       0/     22     0%
+Info: 	           MIPI_OBUF:       0/     20     0%
+
+Info: Running custom HCLK placer...
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 275 cells, random placement wirelen = 9323.
+Info:     at initial placer iter 0, wirelen = 67
+Info:     at initial placer iter 1, wirelen = 50
+Info:     at initial placer iter 2, wirelen = 48
+Info:     at initial placer iter 3, wirelen = 48
+Info: Running main analytical placer, max placement attempts per cell = 21632.
+Info:     at iteration #1, type ALU: wirelen solved = 48, spread = 191, legal = 204; time = 0.00s
+Info:     at iteration #1, type GSR: wirelen solved = 204, spread = 204, legal = 216; time = 0.00s
+Info:     at iteration #1, type LUT4: wirelen solved = 289, spread = 733, legal = 766; time = 0.00s
+Info:     at iteration #1, type MUX2_LUT5: wirelen solved = 641, spread = 638, legal = 741; time = 0.00s
+Info:     at iteration #1, type DFF: wirelen solved = 653, spread = 849, legal = 1142; time = 0.01s
+Info:     at iteration #1, type VCC: wirelen solved = 1142, spread = 1142, legal = 1142; time = 0.00s
+Info:     at iteration #1, type GND: wirelen solved = 1140, spread = 1140, legal = 1156; time = 0.00s
+Info:     at iteration #1, type MUX2_LUT6: wirelen solved = 1110, spread = 1121, legal = 1212; time = 0.00s
+Info:     at iteration #1, type ALL: wirelen solved = 50, spread = 777, legal = 1192; time = 0.02s
+Info:     at iteration #2, type ALU: wirelen solved = 1136, spread = 1153, legal = 1214; time = 0.00s
+Info:     at iteration #2, type GSR: wirelen solved = 1214, spread = 1214, legal = 1214; time = 0.00s
+Info:     at iteration #2, type LUT4: wirelen solved = 837, spread = 925, legal = 1096; time = 0.01s
+Info:     at iteration #2, type MUX2_LUT5: wirelen solved = 1032, spread = 1037, legal = 1131; time = 0.00s
+Info:     at iteration #2, type DFF: wirelen solved = 871, spread = 962, legal = 1117; time = 0.01s
+Info:     at iteration #2, type VCC: wirelen solved = 1117, spread = 1117, legal = 1117; time = 0.00s
+Info:     at iteration #2, type GND: wirelen solved = 1100, spread = 1100, legal = 1117; time = 0.00s
+Info:     at iteration #2, type MUX2_LUT6: wirelen solved = 1108, spread = 1108, legal = 1118; time = 0.00s
+Info:     at iteration #2, type ALL: wirelen solved = 109, spread = 559, legal = 1095; time = 0.02s
+Info:     at iteration #3, type ALU: wirelen solved = 1045, spread = 1052, legal = 1090; time = 0.00s
+Info:     at iteration #3, type GSR: wirelen solved = 1090, spread = 1090, legal = 1090; time = 0.00s
+Info:     at iteration #3, type LUT4: wirelen solved = 753, spread = 832, legal = 1009; time = 0.01s
+Info:     at iteration #3, type MUX2_LUT5: wirelen solved = 969, spread = 977, legal = 1043; time = 0.00s
+Info:     at iteration #3, type DFF: wirelen solved = 759, spread = 850, legal = 1024; time = 0.01s
+Info:     at iteration #3, type VCC: wirelen solved = 1024, spread = 1024, legal = 1024; time = 0.00s
+Info:     at iteration #3, type GND: wirelen solved = 1009, spread = 1009, legal = 1024; time = 0.00s
+Info:     at iteration #3, type MUX2_LUT6: wirelen solved = 1009, spread = 1009, legal = 1021; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 140, spread = 568, legal = 1026; time = 0.02s
+Info:     at iteration #4, type ALU: wirelen solved = 992, spread = 996, legal = 1044; time = 0.00s
+Info:     at iteration #4, type GSR: wirelen solved = 1044, spread = 1044, legal = 1044; time = 0.00s
+Info:     at iteration #4, type LUT4: wirelen solved = 756, spread = 849, legal = 1050; time = 0.01s
+Info:     at iteration #4, type MUX2_LUT5: wirelen solved = 1030, spread = 1029, legal = 1063; time = 0.00s
+Info:     at iteration #4, type DFF: wirelen solved = 831, spread = 1002, legal = 1190; time = 0.01s
+Info:     at iteration #4, type VCC: wirelen solved = 1190, spread = 1190, legal = 1190; time = 0.00s
+Info:     at iteration #4, type GND: wirelen solved = 1173, spread = 1173, legal = 1190; time = 0.00s
+Info:     at iteration #4, type MUX2_LUT6: wirelen solved = 1175, spread = 1182, legal = 1192; time = 0.00s
+Info:     at iteration #4, type ALL: wirelen solved = 195, spread = 693, legal = 1124; time = 0.02s
+Info:     at iteration #5, type ALU: wirelen solved = 1116, spread = 1121, legal = 1151; time = 0.00s
+Info:     at iteration #5, type GSR: wirelen solved = 1151, spread = 1151, legal = 1151; time = 0.00s
+Info:     at iteration #5, type LUT4: wirelen solved = 834, spread = 916, legal = 1105; time = 0.01s
+Info:     at iteration #5, type MUX2_LUT5: wirelen solved = 1082, spread = 1083, legal = 1107; time = 0.00s
+Info:     at iteration #5, type DFF: wirelen solved = 784, spread = 987, legal = 1213; time = 0.01s
+Info:     at iteration #5, type VCC: wirelen solved = 1213, spread = 1213, legal = 1213; time = 0.00s
+Info:     at iteration #5, type GND: wirelen solved = 1198, spread = 1198, legal = 1213; time = 0.00s
+Info:     at iteration #5, type MUX2_LUT6: wirelen solved = 1205, spread = 1205, legal = 1215; time = 0.00s
+Info:     at iteration #5, type ALL: wirelen solved = 213, spread = 650, legal = 1075; time = 0.01s
+Info:     at iteration #6, type ALU: wirelen solved = 1054, spread = 1057, legal = 1075; time = 0.00s
+Info:     at iteration #6, type GSR: wirelen solved = 1075, spread = 1075, legal = 1075; time = 0.00s
+Info:     at iteration #6, type LUT4: wirelen solved = 738, spread = 821, legal = 1003; time = 0.00s
+Info:     at iteration #6, type MUX2_LUT5: wirelen solved = 974, spread = 992, legal = 1048; time = 0.00s
+Info:     at iteration #6, type DFF: wirelen solved = 823, spread = 928, legal = 1137; time = 0.01s
+Info:     at iteration #6, type VCC: wirelen solved = 1137, spread = 1137, legal = 1137; time = 0.00s
+Info:     at iteration #6, type GND: wirelen solved = 1122, spread = 1122, legal = 1137; time = 0.00s
+Info:     at iteration #6, type MUX2_LUT6: wirelen solved = 1130, spread = 1140, legal = 1161; time = 0.00s
+Info:     at iteration #6, type ALL: wirelen solved = 224, spread = 637, legal = 1033; time = 0.01s
+Info:     at iteration #7, type ALU: wirelen solved = 991, spread = 1002, legal = 1029; time = 0.00s
+Info:     at iteration #7, type GSR: wirelen solved = 1029, spread = 1029, legal = 1029; time = 0.00s
+Info:     at iteration #7, type LUT4: wirelen solved = 693, spread = 751, legal = 938; time = 0.00s
+Info:     at iteration #7, type MUX2_LUT5: wirelen solved = 880, spread = 901, legal = 935; time = 0.00s
+Info:     at iteration #7, type DFF: wirelen solved = 757, spread = 854, legal = 942; time = 0.00s
+Info:     at iteration #7, type VCC: wirelen solved = 942, spread = 942, legal = 942; time = 0.00s
+Info:     at iteration #7, type GND: wirelen solved = 931, spread = 931, legal = 942; time = 0.00s
+Info:     at iteration #7, type MUX2_LUT6: wirelen solved = 938, spread = 953, legal = 983; time = 0.00s
+Info:     at iteration #7, type ALL: wirelen solved = 256, spread = 630, legal = 981; time = 0.01s
+Info:     at iteration #8, type ALU: wirelen solved = 947, spread = 955, legal = 967; time = 0.00s
+Info:     at iteration #8, type GSR: wirelen solved = 967, spread = 967, legal = 967; time = 0.00s
+Info:     at iteration #8, type LUT4: wirelen solved = 705, spread = 764, legal = 928; time = 0.00s
+Info:     at iteration #8, type MUX2_LUT5: wirelen solved = 827, spread = 827, legal = 908; time = 0.00s
+Info:     at iteration #8, type DFF: wirelen solved = 748, spread = 890, legal = 990; time = 0.00s
+Info:     at iteration #8, type VCC: wirelen solved = 990, spread = 990, legal = 990; time = 0.00s
+Info:     at iteration #8, type GND: wirelen solved = 980, spread = 980, legal = 990; time = 0.00s
+Info:     at iteration #8, type MUX2_LUT6: wirelen solved = 980, spread = 985, legal = 984; time = 0.00s
+Info:     at iteration #8, type ALL: wirelen solved = 280, spread = 610, legal = 935; time = 0.01s
+Info:     at iteration #9, type ALU: wirelen solved = 907, spread = 915, legal = 951; time = 0.00s
+Info:     at iteration #9, type GSR: wirelen solved = 951, spread = 951, legal = 951; time = 0.00s
+Info:     at iteration #9, type LUT4: wirelen solved = 678, spread = 791, legal = 853; time = 0.00s
+Info:     at iteration #9, type MUX2_LUT5: wirelen solved = 805, spread = 805, legal = 874; time = 0.00s
+Info:     at iteration #9, type DFF: wirelen solved = 705, spread = 811, legal = 901; time = 0.01s
+Info:     at iteration #9, type VCC: wirelen solved = 901, spread = 901, legal = 901; time = 0.00s
+Info:     at iteration #9, type GND: wirelen solved = 892, spread = 892, legal = 901; time = 0.00s
+Info:     at iteration #9, type MUX2_LUT6: wirelen solved = 883, spread = 882, legal = 914; time = 0.00s
+Info:     at iteration #9, type ALL: wirelen solved = 277, spread = 577, legal = 955; time = 0.01s
+Info:     at iteration #10, type ALU: wirelen solved = 935, spread = 942, legal = 996; time = 0.00s
+Info:     at iteration #10, type GSR: wirelen solved = 996, spread = 996, legal = 996; time = 0.00s
+Info:     at iteration #10, type LUT4: wirelen solved = 664, spread = 747, legal = 891; time = 0.00s
+Info:     at iteration #10, type MUX2_LUT5: wirelen solved = 858, spread = 858, legal = 899; time = 0.00s
+Info:     at iteration #10, type DFF: wirelen solved = 719, spread = 841, legal = 953; time = 0.01s
+Info:     at iteration #10, type VCC: wirelen solved = 953, spread = 953, legal = 953; time = 0.00s
+Info:     at iteration #10, type GND: wirelen solved = 951, spread = 951, legal = 953; time = 0.00s
+Info:     at iteration #10, type MUX2_LUT6: wirelen solved = 939, spread = 939, legal = 954; time = 0.00s
+Info:     at iteration #10, type ALL: wirelen solved = 293, spread = 575, legal = 927; time = 0.01s
+Info:     at iteration #11, type ALU: wirelen solved = 903, spread = 906, legal = 930; time = 0.00s
+Info:     at iteration #11, type GSR: wirelen solved = 930, spread = 930, legal = 930; time = 0.00s
+Info:     at iteration #11, type LUT4: wirelen solved = 633, spread = 687, legal = 876; time = 0.00s
+Info:     at iteration #11, type MUX2_LUT5: wirelen solved = 863, spread = 863, legal = 909; time = 0.00s
+Info:     at iteration #11, type DFF: wirelen solved = 766, spread = 836, legal = 959; time = 0.01s
+Info:     at iteration #11, type VCC: wirelen solved = 959, spread = 959, legal = 959; time = 0.00s
+Info:     at iteration #11, type GND: wirelen solved = 957, spread = 957, legal = 959; time = 0.00s
+Info:     at iteration #11, type MUX2_LUT6: wirelen solved = 947, spread = 952, legal = 999; time = 0.00s
+Info:     at iteration #11, type ALL: wirelen solved = 309, spread = 595, legal = 1012; time = 0.01s
+Info:     at iteration #12, type ALU: wirelen solved = 998, spread = 1001, legal = 1039; time = 0.00s
+Info:     at iteration #12, type GSR: wirelen solved = 1039, spread = 1039, legal = 1039; time = 0.00s
+Info:     at iteration #12, type LUT4: wirelen solved = 784, spread = 903, legal = 1038; time = 0.00s
+Info:     at iteration #12, type MUX2_LUT5: wirelen solved = 1027, spread = 1027, legal = 1062; time = 0.00s
+Info:     at iteration #12, type DFF: wirelen solved = 796, spread = 868, legal = 1046; time = 0.01s
+Info:     at iteration #12, type VCC: wirelen solved = 1046, spread = 1046, legal = 1046; time = 0.00s
+Info:     at iteration #12, type GND: wirelen solved = 1045, spread = 1045, legal = 1046; time = 0.00s
+Info:     at iteration #12, type MUX2_LUT6: wirelen solved = 1042, spread = 1042, legal = 1045; time = 0.00s
+Info:     at iteration #12, type ALL: wirelen solved = 319, spread = 588, legal = 1019; time = 0.01s
+Info:     at iteration #13, type ALU: wirelen solved = 999, spread = 1005, legal = 1047; time = 0.00s
+Info:     at iteration #13, type GSR: wirelen solved = 1047, spread = 1047, legal = 1047; time = 0.00s
+Info:     at iteration #13, type LUT4: wirelen solved = 764, spread = 857, legal = 1021; time = 0.00s
+Info:     at iteration #13, type MUX2_LUT5: wirelen solved = 1006, spread = 1006, legal = 1032; time = 0.00s
+Info:     at iteration #13, type DFF: wirelen solved = 778, spread = 932, legal = 1092; time = 0.01s
+Info:     at iteration #13, type VCC: wirelen solved = 1092, spread = 1092, legal = 1092; time = 0.00s
+Info:     at iteration #13, type GND: wirelen solved = 1091, spread = 1091, legal = 1092; time = 0.00s
+Info:     at iteration #13, type MUX2_LUT6: wirelen solved = 1087, spread = 1087, legal = 1094; time = 0.00s
+Info:     at iteration #13, type ALL: wirelen solved = 340, spread = 648, legal = 1014; time = 0.01s
+Info:     at iteration #14, type ALU: wirelen solved = 992, spread = 1001, legal = 1045; time = 0.00s
+Info:     at iteration #14, type GSR: wirelen solved = 1045, spread = 1045, legal = 1045; time = 0.00s
+Info:     at iteration #14, type LUT4: wirelen solved = 817, spread = 870, legal = 1039; time = 0.00s
+Info:     at iteration #14, type MUX2_LUT5: wirelen solved = 1044, spread = 1044, legal = 1081; time = 0.00s
+Info:     at iteration #14, type DFF: wirelen solved = 792, spread = 952, legal = 1170; time = 0.01s
+Info:     at iteration #14, type VCC: wirelen solved = 1170, spread = 1170, legal = 1170; time = 0.00s
+Info:     at iteration #14, type GND: wirelen solved = 1169, spread = 1169, legal = 1170; time = 0.00s
+Info:     at iteration #14, type MUX2_LUT6: wirelen solved = 1165, spread = 1165, legal = 1166; time = 0.00s
+Info:     at iteration #14, type ALL: wirelen solved = 346, spread = 713, legal = 1056; time = 0.02s
+Info:     at iteration #15, type ALU: wirelen solved = 1038, spread = 1040, legal = 1066; time = 0.00s
+Info:     at iteration #15, type GSR: wirelen solved = 1066, spread = 1066, legal = 1066; time = 0.00s
+Info:     at iteration #15, type LUT4: wirelen solved = 818, spread = 857, legal = 1043; time = 0.00s
+Info:     at iteration #15, type MUX2_LUT5: wirelen solved = 1019, spread = 1019, legal = 1058; time = 0.00s
+Info:     at iteration #15, type DFF: wirelen solved = 771, spread = 933, legal = 1124; time = 0.01s
+Info:     at iteration #15, type VCC: wirelen solved = 1124, spread = 1124, legal = 1124; time = 0.00s
+Info:     at iteration #15, type GND: wirelen solved = 1122, spread = 1122, legal = 1124; time = 0.00s
+Info:     at iteration #15, type MUX2_LUT6: wirelen solved = 1120, spread = 1134, legal = 1125; time = 0.00s
+Info:     at iteration #15, type ALL: wirelen solved = 387, spread = 724, legal = 1063; time = 0.02s
+Info: HeAP Placer Time: 0.76s
+Info:   of which solving equations: 0.34s
+Info:   of which spreading cells: 0.03s
+Info:   of which strict legalisation: 0.25s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 4, wirelen = 927
+Info:   at iteration #5: temp = 0.000000, timing cost = 3, wirelen = 732
+Info:   at iteration #10: temp = 0.000000, timing cost = 4, wirelen = 644
+Info:   at iteration #15: temp = 0.000000, timing cost = 3, wirelen = 611
+Info:   at iteration #19: temp = 0.000000, timing cost = 1, wirelen = 580 
+Info: SA placement time 0.22s
+
+Info: Max frequency for clock 'clk_IBUF_I_O': 603.50 MHz (PASS at 27.00 MHz)
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 35380,  35421) |+
+Info: [ 35421,  35462) | 
+Info: [ 35462,  35503) | 
+Info: [ 35503,  35544) | 
+Info: [ 35544,  35585) |+
+Info: [ 35585,  35626) | 
+Info: [ 35626,  35667) | 
+Info: [ 35667,  35708) | 
+Info: [ 35708,  35749) | 
+Info: [ 35749,  35790) |*******+
+Info: [ 35790,  35831) | 
+Info: [ 35831,  35872) | 
+Info: [ 35872,  35913) | 
+Info: [ 35913,  35954) | 
+Info: [ 35954,  35995) |**************+
+Info: [ 35995,  36036) | 
+Info: [ 36036,  36077) | 
+Info: [ 36077,  36118) | 
+Info: [ 36118,  36159) | 
+Info: [ 36159,  36200) |************************************************************ 
+Info: Checksum: 0x2458996e
+Info: Routing globals...
+Info:     'clk_IBUF_I_O' net was routed using global resources only.
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 1085 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |       67        846 |   67   846 |       165|       3.05       3.05|
+Info:       1203 |       97       1007 |   30   161 |         0|       0.56       3.61|
+Info: Routing complete.
+Info: Router1 time 3.61s
+Info: Checksum: 0xc2295ba8
+
+Info: No Fmax available; no interior timing paths found in design.
+
+Info: Program finished normally.
