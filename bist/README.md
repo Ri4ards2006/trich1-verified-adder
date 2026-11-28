@@ -63,6 +63,8 @@ Gowin-STA-Fmax = Spalte `gowin_fmax_testclk_mhz` in `out_gowin/builds_gowin.csv`
 
 Nächster Sweep-Punkt mit Fehlern (single): TRICH-1 bei 37,8 MHz, Dual-Carry-Chain und Tabellenstil bei 75,0 MHz.
 
+Die Spalte `room_temp` in den CSVs ist ein geschätzter, kein gemessener Wert.
+
 ### `openflow_evidence/` – Belege für den Open-Flow-Fehler
 
 Open-Flow-Builds (`synth_gowin -nodsp`, mit ALU-Zellen), gemessen in `results/bist_silicon.csv`
