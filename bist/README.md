@@ -1,6 +1,6 @@
 # On-Chip-Selbsttest (BIST): alle 3^19 Eingaben am PLL-Takt
 
-Prüft den 9-Trit-Addierer **auf deinem Tang Nano 9K**: Ein Zähler erzeugt jede gültige Eingabe
+Prüft den 9-Trit-Addierer **auf einem Tang Nano 9K**: Ein Zähler erzeugt jede gültige Eingabe
 `(a, b, c0)` genau einmal pro Lauf (3^19 = 1 162 261 467 Vektoren), der Prüfer vergleicht jedes
 Ergebnis mit `A + B + C − 3^9` aus binären Schattenzählern. Takt des Prüflings: rPLL (12–148 MHz).
 Bericht nach jedem Lauf über die USB-UART (115 200 Bd, 8N1), Läufe wiederholen sich endlos.

@@ -86,7 +86,7 @@ open-toolchain builds that fail on silicon, kept as evidence. Measured error cou
 Lean 4.36.0 (pinned in `lean/lean-toolchain`), Yosys 0.67–0.71, nextpnr-himbaechel 0.10–0.11,
 Apicula, SymbiYosys + z3, Verilator 5.020, Icarus Verilog 12.0, Go 1.26, Gowin EDA V1.9.9.03 Education.
 
-Detailed German notes: `README.de.md`, `bist/README.md`.
+Detailed notes on the self-test (German): `bist/README.md`.
 
 ## Citation and license
 
